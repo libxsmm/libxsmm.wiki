@@ -1,7 +1,8 @@
 # Welcome to the LIBXSMM Wiki!
 
-We are simply collecting various kinds of information in the Wiki. The Wiki can be use whenever the piece of information is not (yet) ready or never intended to end up in the end-user documentation. The Wiki can be also used to document internal development process, or to keep best practices in mind.
+We are collecting various kinds of information in the Wiki. These pages can be used whenever a piece of information is not (yet) ready for the end-user documentation, or if it is targeting a different audience (contributors). The Wiki can document the development process and to keep best practices in mind.
 ***
+[![coverage](https://codecov.io/github/hfp/libxsmm/coverage.svg?branch=master)](https://codecov.io/github/hfp/libxsmm?branch=master)
 
 **Release Checklist**
 * Last commit before release should update `version.txt` to anticipated version (e.g., master-1.2)
