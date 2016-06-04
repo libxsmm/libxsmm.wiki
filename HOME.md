@@ -2,6 +2,8 @@
 
 We are collecting various kinds of information in the Wiki. These pages can be used whenever a piece of information is not (yet) ready for the end-user documentation, or if it is targeting a different audience (contributors). The Wiki can document the development process and to keep best practices in mind.
 ***
+[![Build Status](https://travis-ci.org/hfp/libxsmm.svg?branch=development)](https://travis-ci.org/hfp/libxsmm)
+[![Build Status](https://travis-ci.org/hfp/libxsmm.svg?branch=master)](https://travis-ci.org/hfp/libxsmm)
 [![coverage](https://codecov.io/github/hfp/libxsmm/coverage.svg?branch=master)](https://codecov.io/github/hfp/libxsmm?branch=master)
 
 **Release Checklist**
