@@ -2,13 +2,18 @@
 
 We are collecting various kinds of information in the Wiki. These pages can be used whenever a piece of information is not (yet) ready for the end-user documentation, or if it is targeting a different audience (contributors). The Wiki can document the development process and to keep best practices in mind.
 ***
-[![Build Status](https://travis-ci.org/hfp/libxsmm.svg?branch=development)](https://travis-ci.org/hfp/libxsmm)
+[![Build Status](https://travis-ci.org/hfp/libxsmm.svg?branch=release)](https://travis-ci.org/hfp/libxsmm)
 [![Build Status](https://travis-ci.org/hfp/libxsmm.svg?branch=master)](https://travis-ci.org/hfp/libxsmm)
 [![coverage](https://codecov.io/github/hfp/libxsmm/coverage.svg?branch=master)](https://codecov.io/github/hfp/libxsmm?branch=master)
 
+**Branches**
+* Master: unreleased features and development (unstable)
+* Release: selected changes for upcoming release
+
 **Release Checklist**
-* Last commit before release should update `version.txt` to anticipated version (e.g., master-1.2)
-* Release information is drafted, and intended version tag matches 'version.txt' (last commit)
+* Make sure to switch to the release branch and to merge all necessary changes from master branch
+* Last commit before release should update `version.txt` to the upcoming version (e.g., release-1.2)
+* Release information is drafted, and the intended version tag matches 'version.txt' (last commit)
 
 **Debugging CI Failures**
 * Rely on a virtualized environment (Vagrant) similar to the Travis-CI environment, and attempt to build, debug, reproduce the failure.
