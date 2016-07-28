@@ -13,7 +13,8 @@ We are collecting various kinds of information in the Wiki. These pages can be u
 **Release Checklist**
 * Make sure to switch to the release branch and to merge all necessary changes from master branch
 * Last commit before release should update `version.txt` to the upcoming version (e.g., release-1.2)
-* Release information is drafted, and the intended version tag matches 'version.txt' (last commit)
+* The download URL in README.md should be updated, and the documentation should be regenerated
+* Release information is drafted, and the version tag (release branch) matches 'version.txt'
 
 **Debugging CI Failures**
 * Rely on a virtualized environment (Vagrant) similar to the Travis-CI environment, and attempt to build, debug, reproduce the failure.
