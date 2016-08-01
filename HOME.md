@@ -11,10 +11,10 @@ We are collecting various kinds of information in the Wiki. These pages can be u
 * Release: selected changes for upcoming release
 
 **Release Checklist**
-* Make sure to switch to the release branch and to merge all necessary changes from master branch
-* Last commit before release should update `version.txt` to the upcoming version (e.g., release-1.2)
-* The download URL in README.md should be updated, and the documentation should be regenerated
-* Release information is drafted, and the version tag (release branch) matches 'version.txt'
+* Make sure to switch to the release branch and to merge all necessary changes from master branch (and later merge adjustments for the release back into the master).
+* The last commit before release should update `version.txt` to the upcoming version (e.g., release-1.5.1).
+* The download-URL in README.md should be updated, and the documentation should be regenerated. The [homepage](http://hfp.github.io/libxsmm/) should be regenerated as well (can be done later).
+* The release information is drafted, and the version tag (release branch) matches the version in 'version.txt'.
 
 **Debugging CI Failures**
 * Rely on a virtualized environment (Vagrant) similar to the Travis-CI environment, and attempt to build, debug, reproduce the failure.
