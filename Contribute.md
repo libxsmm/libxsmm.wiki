@@ -6,6 +6,7 @@ this is an agile project, and you are welcome to make suggestions, to improve ou
 * The library is implemented in C, and more specifically adheres pedantically to the C89 standard. One may check compilation of any contribution using ´make PEDANTIC=2´.
 * Since the library also supports a header-only use case (mainly aiming for C++ libraries using LIBXSMM), the C code must be also accepted as C++ code. This is currently only weakly exercised (´make test´, and perhaps some sample codes), and may be combined with PEDANTIC=2.
 * Sample code may be written in C, C++, Fortran, or any language used by an application represented by the sample code. For example Shell scripts or Python code.
+* Regarding Git, this follow any good and usual practices. However, it is expected to make meaningful comments (commit message).
 
 **Supported Compilers**
 * Our main compiler suite is based on GNU's Compiler Collection, but complemented by Clang/Clang++. Our Travis CI suite tends to use older GCC/Clang versions, which is our effective minimum requirement. The actual compiler versions are exercised and stated during compilation. Travis CI must pass for any contribution, and should not introduce warnings (Travis log).
