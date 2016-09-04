@@ -10,5 +10,14 @@ A more recent addition are GEMM routines which are parallelized using OpenMP (`l
 ### How to determine whether an application can benefit from using LIBXSMM or not?
 Given the application uses BLAS to carry out matrix multiplications, one may link against [Intel&#160;MKL&#160;11.2](https://registrationcenter.intel.com/en/forms/?productid=2558) (or higher), set the environment variable MKL_VERBOSE=1, and run the application using a representative workload (`env MKL_VERBOSE=1 ./workload > verbose.txt`). The collected output is the starting point for evaluating the problem sizes as imposed by the workload (`grep -a "MKL_VERBOSE DGEMM(N,N" verbose.txt | cut -d'(' -f2 | cut -d, -f3-5"`).
 
-### What is the purpose of ROW_MAJOR vs. COL_MAJOR?
+### What about complex and mixed types?
+This question refers to the following kind of element type of the GEMM interface of LIBXSMM:
+* Complex types: complex numbers in single and double-precision,
+* Mixed types: e.g. real double-precision and complex double-precision
+There are no (immediate) plans to support more types for the GEMM part. Please note, that convolutions are a different topic!
+
+### What about voting for features?
+A feature request is something which is entirely not supported at the moment of discovering the "issue". We cannot know your particular use case, and we welcome your input and feedback! Also, please do not hesitate to articulate any issue that you encounter. One goal is to make using this library as smooth as possible. However, we do not seek for any kind of "voting for features" (and the development of the library is not a democratic process).
+
+### \<DEPRECATED\> What is the purpose of ROW_MAJOR vs. COL_MAJOR?
 This build configuration is deprecated ([issue 85](https://github.com/hfp/libxsmm/issues/85)), otherwise there is nothing one cannot achieve with row-major as opposed to column-major storage order. In particular the choice is not about whether a program is written in C/C++ or in FORTRAN. The ROW_MAJOR setting is just offered for existing code, which calls into function(s) that assume row-major storage order and where these calls are to be replaced by LIBXSMM in a "1:1 fashion". It is encouraged to avoid the ROW_MAJOR setting since BLAS implies COL_MAJOR (and LIBXSMM is supposed to be compatible with BLAS). [More...](https://github.com/hfp/libxsmm/issues/80)
