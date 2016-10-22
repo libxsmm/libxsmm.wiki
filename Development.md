@@ -2,6 +2,7 @@
 
 [![Build Status](https://travis-ci.org/hfp/libxsmm.svg?branch=release)](https://travis-ci.org/hfp/libxsmm)
 [![Build Status](https://travis-ci.org/hfp/libxsmm.svg?branch=master)](https://travis-ci.org/hfp/libxsmm)
+[![Code Health](https://landscape.io/github/hfp/libxsmm/master/landscape.svg?style=flat)](https://landscape.io/github/hfp/libxsmm/master)
 [![coverage](https://codecov.io/github/hfp/libxsmm/coverage.svg?branch=master)](https://codecov.io/github/hfp/libxsmm?branch=master)
 
 **Branches**
