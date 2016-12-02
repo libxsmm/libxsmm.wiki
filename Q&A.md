@@ -11,6 +11,13 @@ A more recent addition are GEMM routines which are parallelized using OpenMP (`l
 ### How to determine whether an application can benefit from using LIBXSMM or not?
 Given the application uses BLAS to carry out matrix multiplications, one may use the [Call Wrapper](#call-wrapper), and measure the application performance e.g., time to solution. However, the latter can significantly improve when using LIBXSMM's API directly. To check whether there are applicable GEMM-calls, the [Verbose Mode](#verbose-mode) can help to collect an insight. Further, when an application uses [Intel&#160;MKL&#160;11.2](https://registrationcenter.intel.com/en/forms/?productid=2558) (or higher), then running the application with the environment variable MKL_VERBOSE=1 (`env MKL_VERBOSE=1 ./workload > verbose.txt`) can collect a similar insight (`grep -a "MKL_VERBOSE DGEMM(N,N" verbose.txt | cut -d'(' -f2 | cut -d, -f3-5"`).
 
+### Is LIBXSMM compatible from version-to-version, or what is the ABI commitment?
+One may have a look at https://github.com/hfp/libxsmm/issues/120#issuecomment-264498939, but in short:
+* Binary compatibility of any sort is not tested right now, and hence does not exist.
+* Major versions are meant to break binary compatibility of an existing integration.
+* Minor versions may break binary compatibility of recently introduced features.
+* Update and patch versions are *meant* to be binary compatible ("guarantee").
+
 ### What about complex and mixed types?
 This question refers to the following kind of element type of the GEMM interface of LIBXSMM:
 * Complex types: complex numbers in single and double-precision,
