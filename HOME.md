@@ -5,4 +5,5 @@ We are collecting various kinds of information in the Wiki. These pages can be u
 ---
 * [How to Contribute](https://github.com/hfp/libxsmm/wiki/Contribute)
 * [Development](https://github.com/hfp/libxsmm/wiki/Development)
+* [Build Status](https://github.com/hfp/libxsmm/wiki/Status)
 * [Q&A](https://github.com/hfp/libxsmm/wiki/Q&A)
