@@ -1,7 +1,3 @@
-[![Build Status](https://travis-ci.org/hfp/libxsmm.svg?branch=release)](https://travis-ci.org/hfp/libxsmm)
-[![Build Status](https://travis-ci.org/hfp/libxsmm.svg?branch=master)](https://travis-ci.org/hfp/libxsmm)
-[![coverage](https://codecov.io/github/hfp/libxsmm/coverage.svg?branch=master)](https://codecov.io/github/hfp/libxsmm?branch=master)
-
 **Branches**
 * Master: unreleased features and development (unstable)
 * Release: selected changes for upcoming release
