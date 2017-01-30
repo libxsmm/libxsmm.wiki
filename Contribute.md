@@ -3,7 +3,7 @@ Dear Contributor,
 this is an agile project, and you are welcome to make suggestions, to improve our implementation, or to evolve (and perhaps refine) the interface of LIBXSMM! There are a few rules and coding standards to follow, and we are asking you to review (and perhaps discuss and refine these rules), but to also adhere with your best effort. Right now, rules are not "enforced" by scripts or such. If this would be helpful - please let us know.
 
 **Coding Standard**
-* The library is implemented in C, and more specifically adheres pedantically to the C89 standard. One may check compilation of any contribution using **`make PEDANTIC=2`**.
+* The library is implemented in C, and more specifically adheres **pedantically** to the C89 standard. One may check compilation of any contribution using **`make PEDANTIC=2`**.
 * Since the library also supports a [header-only](https://github.com/hfp/libxsmm/#header-only) use case (mainly aiming for C++ libraries using LIBXSMM), the C code must be also accepted as C++ code. This is currently only weakly exercised (`make test-cpp`).
 * Sample code may be written in C, C++, Fortran, or any language used by an application represented by the sample code. For instance, Shell scripts or Python code may be another item of the list.
 * Regarding Git, please follow any "good and usual practices". However, it is expected to make a meaningful comment for every commit (commit message). We do not rush code into the repository a.k.a. "update", "going home now", or "good evening".
