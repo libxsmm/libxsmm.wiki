@@ -11,6 +11,8 @@ this is an agile project, and you are welcome to make suggestions, to improve ou
 **Supported Compilers**
 * Our main compiler suite is based on GNU's Compiler Collection, but complemented with LLVM/Clang (`clang` and `clang++`). Our Travis CI suite tends to use older GCC/Clang versions, which is our effective minimum requirement. The actual compiler versions are exercised and stated during compilation. Travis CI must pass for any contribution.
 * A variety of Intel Compiler versions is also needed to be checked prior to any release of LIBXSMM. It is not necessary to check with Intel Compiler when making a contribution. One can find the build complete build status [here](https://github.com/hfp/libxsmm/wiki/Status).
+* Please rely on [wrappers](https://github.com/hfp/libxsmm/blob/master/include/libxsmm_macros.h) for compiler directives (pragmas) e.g., `LIBXSMM_PRAGMA_SIMD` rather than `#pragma simd`. If there is a certain directive missing, please request it!
+* Please use the LIBXSMM_VLA_* macros rather than compiler-specific expression to handle multi-dimensional arrays. The VLA-macros do not require any further distinction between different compilers (no ifdef, etc.).
 
 **Pedantic Rules**
 * Beyond compiling with PEDANTIC=2, there are some "unwritten" rules such as respecting the coding style of a particular component of LIBXSMM. For instance, the frontend code (`include/*` and `src/libxsmm*`) somewhat differs in style when compared to the backend code (rest of `src` directory).  
