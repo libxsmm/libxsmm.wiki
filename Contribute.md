@@ -5,6 +5,7 @@ this is an agile project, and you are welcome to make suggestions, to improve ou
 **Coding Standard**
 * The library is implemented in C, and more specifically adheres **pedantically** to the C89 standard. One may check compilation of any contribution using **`make PEDANTIC=2`**.
 * Since the library also supports a [header-only](https://github.com/hfp/libxsmm/#header-only) use case (mainly aiming for C++ libraries using LIBXSMM), the C code must be also accepted as C++ code. This is currently only weakly exercised (`make test-cpp`).
+* Please pay attention to function attributes and naming convention. Internal functions are function private to a translation unit, such function should carry "internal_[name of the translation unit]" as a prefix (e.g., `internal_dnn_handle_somefunction` when it is located in libxsmm_dnn_handle.c). Such function must carry `LIBXSMM_INLINE LIBXSMM_RETARGETABLE` in front of the return type, and no prototype is needed.
 * Sample code may be written in C, C++, Fortran, or any language used by an application represented by the sample code. For instance, Shell scripts or Python code may be another item of the list.
 * Regarding Git, please follow any "good and usual practices". However, it is expected to make a meaningful comment for every commit (commit message). We do not rush code into the repository a.k.a. "update", "going home now", or "good evening".
 
@@ -28,6 +29,7 @@ More particular, please respect:
   * Comparisons against a constant value should bring the constant into a leading position.
   * No trailing white spaces please (our head does not fall to sleep while we are coding ;-)
   * No tabs please (our code is not about dirty dishes ;-)
+  * No calls to `exit` anywhere (except sample code).
 * Good and usual practices
   * Please do not pollute the global namespace with generic symbol names (macros and code!)
   * Please do **not** omit curly braces for multi-line control-flow
