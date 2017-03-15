@@ -18,14 +18,14 @@
 
 ### Longer-term Issues
 
-* Issue #13: Remove exit calls and instead propagate errors to the call side
-* Issue #14: Remove any calls performing non-private file I/O (incl. console output)
-* Issue #18: Support for TransB in the generator backend
-* Issue #19: Support for Alpha=-1
-* Issue #20: Support for arbitrary values of alpha and beta
-* Issue #21: Loop elimination in generated code
-* Issue #25: Implement streaming stores
-* Issue #71: Make LIBXSMM available for Microsoft Windows OS
-* Issue #72: Share code registry across MPI processes
-* Issue #85: Support the CBLAS interface
-* Issue #153: libxsmm_gemm with trans arguments "T", "T"
+* [Issue #13](https://github.com/hfp/libxsmm/issues/13): Remove exit calls and instead propagate errors to the call side
+* [Issue #14](https://github.com/hfp/libxsmm/issues/14): Remove any calls performing non-private file I/O (incl. console output)
+* [Issue #18](https://github.com/hfp/libxsmm/issues/18): Support for TransB in the generator backend
+* [Issue #19](https://github.com/hfp/libxsmm/issues/19): Support for Alpha=-1
+* [Issue #20](https://github.com/hfp/libxsmm/issues/20): Support for arbitrary values of alpha and beta
+* [Issue #21](https://github.com/hfp/libxsmm/issues/21): Loop elimination in generated code
+* [Issue #25](https://github.com/hfp/libxsmm/issues/25): Implement streaming stores
+* [Issue #71](https://github.com/hfp/libxsmm/issues/71): Make LIBXSMM available for Microsoft Windows OS
+* [Issue #72](https://github.com/hfp/libxsmm/issues/72): Share code registry across MPI processes
+* [Issue #85](https://github.com/hfp/libxsmm/issues/85): Support the CBLAS interface
+* [Issue #153](https://github.com/hfp/libxsmm/issues/153): libxsmm_gemm with trans arguments "T", "T"
