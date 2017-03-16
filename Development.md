@@ -28,4 +28,5 @@
 * [Issue #71](https://github.com/hfp/libxsmm/issues/71): Make LIBXSMM available for Microsoft Windows OS
 * [Issue #72](https://github.com/hfp/libxsmm/issues/72): Share code registry across MPI processes
 * [Issue #85](https://github.com/hfp/libxsmm/issues/85): Support the CBLAS interface
+* [Issue #92](https://github.com/hfp/libxsmm/issues/92): Deprecating libxsmm_prefetch_type
 * [Issue #153](https://github.com/hfp/libxsmm/issues/153): libxsmm_gemm with trans arguments "T", "T"
