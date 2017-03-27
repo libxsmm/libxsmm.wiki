@@ -24,7 +24,7 @@ One may have a look at https://github.com/hfp/libxsmm/issues/120#issuecomment-26
 * Update and patch versions are *meant* to be binary compatible ("guarantee").
 
 ### What Operating Systems are covered by LIBXSMM, and what about Microsoft Windows?
-The answer here focuses on the actual runtime support rather than the supported compiler tool chains used to build the library. All flavors of Linux are supported (if the library was successfully built), which includes installations running a security-hardened Linux kernel (SELinux). The Apple OS (OSX) is supported, which also includes more recent SIP-enabled versions (System Integrity Protection). The BSD OS is also supported, but building the library is only occasionally validated. Microsoft Windows is supported only for non-JIT operation due to an unsupported calling convention (see also issue #71).
+The answer here focuses on the actual runtime support rather than the supported compiler tool chains used to build the library. All flavors of Linux are supported (if the library was successfully built), which includes installations running a security-hardened Linux kernel (SELinux). The Apple OS (OSX) is supported, which also includes more recent SIP-enabled versions (System Integrity Protection). The BSD OS is also supported, but building the library is only occasionally validated. Microsoft Windows is supported only for non-JIT operation due to an unsupported calling convention (see also [issue #71](https://github.com/hfp/libxsmm/issues/71)).
 
 ### What about complex and mixed types?
 This question refers to the following kind of element type of the GEMM interface of LIBXSMM:
