@@ -9,6 +9,7 @@ Clang 3.8 | [![Build status](https://badge.buildkite.com/0f6fb941800441f2ef1ec37
 Clang 4.0 | [![Build status](https://badge.buildkite.com/36dc4a118e5d2b9d0f6f019237cfa3a027c07fbbbaae6e9fec.svg)](https://buildkite.com/intel/clang-4-dot-0)
 GCC 4.8 | [![Build status](https://badge.buildkite.com/5c3fd242c27b364186eef1343f3d2229d6267f2e23cfc95902.svg)](https://buildkite.com/intel/gcc-4-dot-8)
 GCC 4.9 | [![Build status](https://badge.buildkite.com/dafe7b363a2e66f7d5c9087f074f3eceb69b9aae4278202fd7.svg)](https://buildkite.com/intel/gcc-4-dot-9)
-GCC 5.1 | [![Build status](https://badge.buildkite.com/c96c694f9fbfa97461808619f8c20a3f2b98e4d8ccc1d2d025.svg)](https://buildkite.com/intel/gcc-5-dot-1)
+GCC 5.4 | [![Build status](https://badge.buildkite.com/c96c694f9fbfa97461808619f8c20a3f2b98e4d8ccc1d2d025.svg)](https://buildkite.com/intel/gcc-5-dot-4)
+GCC 6.3 | [![Build status](https://badge.buildkite.com/3763eac2100de77bc6b2cc983745a602835fc2a3efbd482827.svg)](https://buildkite.com/intel/gcc-6-dot-3)
 
 [![coverage](https://codecov.io/github/hfp/libxsmm/coverage.svg?branch=master)](https://codecov.io/github/hfp/libxsmm?branch=master)
