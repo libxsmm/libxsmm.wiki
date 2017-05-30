@@ -4,7 +4,7 @@ The "MM" stands for Matrix Multiplication, and the "S" clarifies the working dom
 
 ### What is a small matrix multiplication?
 When characterizing the problem-size using the M, N, and K parameters, a problem-size suitable for LIBXSMM falls approximately within *(M&#160;N&#160;K)<sup>1/3</sup>&#160;\<=&#160;128* (which illustrates that non-square matrices or even "tall and skinny" shapes are covered as well). The library is typically used to generate code up to the specified [threshold](#auto-dispatch). Raising the threshold may not only generate excessive amounts of code (due to unrolling in M or K dimension), but also miss to implement a tiling scheme to effectively utilize the cache hierarchy. For auto-dispatched problem-sizes above the configurable threshold (explicitly JIT'ted code is **not** subject to the threshold), LIBXSMM is falling back to BLAS. In terms of GEMM, the supported kernels are limited to *Alpha := 1*, *Beta := \{ 1, 0 \}*, *TransA := 'N'*, and *TransB = 'N'*.
-> **NOTE**: *Alpha*, *Beta, *TransA*, and *TransB* are limited to `1`, `{ 1, 0 }`, `'N'`, and `'N'` respectively.
+> **NOTE**: *Alpha*, *Beta*, *TransA*, and *TransB* are limited to `1`, `{ 1, 0 }`, `'N'`, and `'N'` respectively.
 
 
 ### What is a small convolution?
