@@ -26,7 +26,8 @@ More particular, please respect:
   * Conditional compilation may look like `#if defined(SYMBOL)` or `#if !defined(SYMBOL)`,  
     except for include guards where `#ifndef` is preferred.
   * Make variables "as constant as possible" even when everything is "just" C code.
-  * Comparisons against a constant value should bring the constant into a leading position.
+  * Comparisons against a constant value should bring the constant into a leading position.  
+    Here is an example why this is preferred: [e2509a9](https://github.com/hfp/libxsmm/commit/e2509a98a00978e77571cc1e9fc2675ec845ee1b)
   * No trailing white spaces please (our head does not fall to sleep while we are coding ;-)
   * No tabs please (our code is not about dirty dishes ;-)
   * No calls to `exit` anywhere (except sample code).
