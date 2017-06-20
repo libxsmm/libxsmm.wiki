@@ -1,5 +1,5 @@
-Compiler | Status | Release | Master
----------|--------|--------|--------
+Name | Status | Release | Master
+-----|--------|---------|-------
 Intel 2014 | [![Build status](https://badge.buildkite.com/50789cf8d9579541e5ab5882a99a765ee3590dc966ecf3eccc.svg)](https://buildkite.com/intel/intel-2014) | &#10004; | &#10004;
 Intel 201x | [![Build status](https://badge.buildkite.com/92cef709f74713e293f30cc9fc16eb31ac6e51a96dd7cd0afe.svg)](https://buildkite.com/intel/intel-201x) | &#10004; | &#10008;
 Intel 2017 | [![Build status](https://badge.buildkite.com/63b5dc4095f460f1c011ae782f8e67ec0b8a6a9732d8abe3c7.svg)](https://buildkite.com/intel/intel-2017) | &#10004; | &#10004;
@@ -10,5 +10,6 @@ GCC 4.9 | [![Build status](https://badge.buildkite.com/416f6c1e57c061a355dcbadb7
 GCC 5.x | [![Build status](https://badge.buildkite.com/416f6c1e57c061a355dcbadb7553dc1ead225c22ce4081231f.svg)](https://buildkite.com/intel/gcc-5-dot-x) | &#10004; | &#10008;
 GCC 6.3 | [![Build status](https://badge.buildkite.com/3763eac2100de77bc6b2cc983745a602835fc2a3efbd482827.svg)](https://buildkite.com/intel/gcc-6-dot-3) | &#10004; | &#10008;
 GCC 7.1 | [![Build status](https://badge.buildkite.com/2e962d4cfc7ddb10a6cd6c27b0d8033edf179a799e156cb363.svg)](https://buildkite.com/intel/gcc-7-dot-1) | &#10004; | &#10004;
+DNN Tests | [![Build status](https://badge.buildkite.com/df3e511c9ef0271f73d887da79126e48de0d9c121eaee64955.svg)](https://buildkite.com/intel/dnn-tests) | &#10004; | &#10004;
 
 [![coverage](https://codecov.io/github/hfp/libxsmm/coverage.svg?branch=master)](https://codecov.io/github/hfp/libxsmm?branch=master)
