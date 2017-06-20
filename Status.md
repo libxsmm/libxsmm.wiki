@@ -7,9 +7,9 @@ Intel 2017 | [![Build status](https://badge.buildkite.com/63b5dc4095f460f1c011ae
 Intel 2018 | [![Build status](https://badge.buildkite.com/6d03466b890628ef4af643d67b7787f6714d5a02cb8b5a2a30.svg)](https://buildkite.com/intel/intel-2018) | &#10004; | &#10004;
 Clang 3.x | [![Build status](https://badge.buildkite.com/9049e809bc25ec244525a66daf085492dc9b13bdd457e1f727.svg)](https://buildkite.com/intel/clang-3-dot-x) | &#10004; | &#10004;
 Clang 4.0 | [![Build status](https://badge.buildkite.com/36dc4a118e5d2b9d0f6f019237cfa3a027c07fbbbaae6e9fec.svg)](https://buildkite.com/intel/clang-4-dot-0) | &#10004; | &#10004;
-GCC 4.8 | [![Build status](https://badge.buildkite.com/5c3fd242c27b364186eef1343f3d2229d6267f2e23cfc95902.svg)](https://buildkite.com/intel/gcc-4-dot-8) | &#10004; | &#10008;
+GCC 4.8 | [![Build status](https://badge.buildkite.com/5c3fd242c27b364186eef1343f3d2229d6267f2e23cfc95902.svg)](https://buildkite.com/intel/gcc-4-dot-8) | &#10004; | &#10004;
 GCC 4.9 | [![Build status](https://badge.buildkite.com/416f6c1e57c061a355dcbadb7553dc1ead225c22ce4081231f.svg)](https://buildkite.com/intel/gcc-5-dot-x) | &#10004; | &#10004;
-GCC 5.x | [![Build status](https://badge.buildkite.com/c96c694f9fbfa97461808619f8c20a3f2b98e4d8ccc1d2d025.svg)](https://buildkite.com/intel/gcc-5-dot-4) | &#10004; | &#10008;
+GCC 5.x | [![Build status](https://badge.buildkite.com/416f6c1e57c061a355dcbadb7553dc1ead225c22ce4081231f.svg)](https://buildkite.com/intel/gcc-5-dot-x) | &#10004; | &#10008;
 GCC 6.3 | [![Build status](https://badge.buildkite.com/3763eac2100de77bc6b2cc983745a602835fc2a3efbd482827.svg)](https://buildkite.com/intel/gcc-6-dot-3) | &#10004; | &#10008;
 GCC 7.1 | [![Build status](https://badge.buildkite.com/2e962d4cfc7ddb10a6cd6c27b0d8033edf179a799e156cb363.svg)](https://buildkite.com/intel/gcc-7-dot-1) | &#10004; | &#10004;
 
