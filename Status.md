@@ -3,7 +3,6 @@ Compiler | Status | Release | Master
 Intel 2014 | [![Build status](https://badge.buildkite.com/50789cf8d9579541e5ab5882a99a765ee3590dc966ecf3eccc.svg)](https://buildkite.com/intel/intel-2014) | &#10004; | &#10004;
 Intel 201x | [![Build status](https://badge.buildkite.com/92cef709f74713e293f30cc9fc16eb31ac6e51a96dd7cd0afe.svg)](https://buildkite.com/intel/intel-201x) | &#10004; | &#10008;
 Intel 2017 | [![Build status](https://badge.buildkite.com/63b5dc4095f460f1c011ae782f8e67ec0b8a6a9732d8abe3c7.svg)](https://buildkite.com/intel/intel-2017) | &#10004; | &#10004;
-Intel 2018 | [![Build status](https://badge.buildkite.com/6d03466b890628ef4af643d67b7787f6714d5a02cb8b5a2a30.svg)](https://buildkite.com/intel/intel-2018) | &#10004; | &#10004;
 Clang 3.x | [![Build status](https://badge.buildkite.com/9049e809bc25ec244525a66daf085492dc9b13bdd457e1f727.svg)](https://buildkite.com/intel/clang-3-dot-x) | &#10004; | &#10004;
 Clang 4.0 | [![Build status](https://badge.buildkite.com/36dc4a118e5d2b9d0f6f019237cfa3a027c07fbbbaae6e9fec.svg)](https://buildkite.com/intel/clang-4-dot-0) | &#10004; | &#10004;
 GCC 4.8 | [![Build status](https://badge.buildkite.com/5c3fd242c27b364186eef1343f3d2229d6267f2e23cfc95902.svg)](https://buildkite.com/intel/gcc-4-dot-8) | &#10004; | &#10004;
