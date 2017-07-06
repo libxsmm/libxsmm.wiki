@@ -10,6 +10,9 @@ GCC 4.9 | [![Build status](https://badge.buildkite.com/416f6c1e57c061a355dcbadb7
 GCC 5.x | [![Build status](https://badge.buildkite.com/416f6c1e57c061a355dcbadb7553dc1ead225c22ce4081231f.svg)](https://buildkite.com/intel/gcc-5-dot-x) | &#10004; | &#10008;
 GCC 6.3 | [![Build status](https://badge.buildkite.com/3763eac2100de77bc6b2cc983745a602835fc2a3efbd482827.svg)](https://buildkite.com/intel/gcc-6-dot-3) | &#10004; | &#10008;
 GCC 7.1 | [![Build status](https://badge.buildkite.com/2e962d4cfc7ddb10a6cd6c27b0d8033edf179a799e156cb363.svg)](https://buildkite.com/intel/gcc-7-dot-1) | &#10004; | &#10004;
+
+Name | Status | Release | Master
+-----|--------|---------|-------
 DNN-1 | [![Build status](https://badge.buildkite.com/a0152fef01d7e96ed81498b99c9ea89c547d0bfe3571bee8eb.svg)](https://buildkite.com/intel/dnn-1) | &#10004; | &#10004;
 DNN-2 | [![Build status](https://badge.buildkite.com/97f0c5c9fd79325bd303771da3f42adc4dadf227e44928947f.svg)](https://buildkite.com/intel/dnn-2) | &#10004; | &#10004;
 DNN-3 | [![Build status](https://badge.buildkite.com/fbddd79db33e5689d61934e32563cf43fbc8cb6a2b8300f20a.svg)](https://buildkite.com/intel/dnn-3) | &#10004; | &#10004;
