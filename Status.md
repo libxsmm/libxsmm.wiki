@@ -1,7 +1,6 @@
-[![Travis CI](https://travis-ci.org/hfp/libxsmm.svg?branch=master)](https://travis-ci.org/hfp/libxsmm) [![coverage](https://codecov.io/github/hfp/libxsmm/coverage.svg?branch=master)](https://codecov.io/github/hfp/libxsmm?branch=master)
-
 Name | Status | Release | Master
 -----|--------|---------|-------
+Travis CI | [[![Build status](https://travis-ci.org/hfp/libxsmm.svg?branch=master)](https://travis-ci.org/hfp/libxsmm) | &#10004; | &#10004;
 Intel 2014 | [![Build status](https://badge.buildkite.com/50789cf8d9579541e5ab5882a99a765ee3590dc966ecf3eccc.svg)](https://buildkite.com/intel/intel-2014) | &#10004; | &#10004;
 Intel 201x | [![Build status](https://badge.buildkite.com/92cef709f74713e293f30cc9fc16eb31ac6e51a96dd7cd0afe.svg)](https://buildkite.com/intel/intel-201x) | &#10004; | &#10008;
 Intel 2017 | [![Build status](https://badge.buildkite.com/63b5dc4095f460f1c011ae782f8e67ec0b8a6a9732d8abe3c7.svg)](https://buildkite.com/intel/intel-2017) | &#10004; | &#10004;
@@ -20,3 +19,5 @@ DNN-1 | [![Build status](https://badge.buildkite.com/a0152fef01d7e96ed81498b99c9
 DNN-2 | [![Build status](https://badge.buildkite.com/97f0c5c9fd79325bd303771da3f42adc4dadf227e44928947f.svg)](https://buildkite.com/intel/dnn-2) | &#10004; | &#10004;
 DNN-3 | [![Build status](https://badge.buildkite.com/fbddd79db33e5689d61934e32563cf43fbc8cb6a2b8300f20a.svg)](https://buildkite.com/intel/dnn-3) | &#10004; | &#10004;
 DNN-4 | [![Build status](https://badge.buildkite.com/df3e511c9ef0271f73d887da79126e48de0d9c121eaee64955.svg)](https://buildkite.com/intel/dnn-4) | &#10004; | &#10004;
+
+[![coverage](https://codecov.io/github/hfp/libxsmm/coverage.svg?branch=master)](https://codecov.io/github/hfp/libxsmm?branch=master)
