@@ -13,6 +13,7 @@ GCC 7.1 | [![Build status](https://badge.buildkite.com/2e962d4cfc7ddb10a6cd6c27b
 
 Name | Status | Release | Master
 -----|--------|---------|-------
+DNN-0 | [![Build status](https://badge.buildkite.com/3cd19f744b0e8a9ef3d4c53e0b2cfeecb14efa924e03f54089.svg)](https://buildkite.com/intel/dnn-0) | &#10004; | &#10004;
 DNN-1 | [![Build status](https://badge.buildkite.com/a0152fef01d7e96ed81498b99c9ea89c547d0bfe3571bee8eb.svg)](https://buildkite.com/intel/dnn-1) | &#10004; | &#10004;
 DNN-2 | [![Build status](https://badge.buildkite.com/97f0c5c9fd79325bd303771da3f42adc4dadf227e44928947f.svg)](https://buildkite.com/intel/dnn-2) | &#10004; | &#10004;
 DNN-3 | [![Build status](https://badge.buildkite.com/fbddd79db33e5689d61934e32563cf43fbc8cb6a2b8300f20a.svg)](https://buildkite.com/intel/dnn-3) | &#10004; | &#10004;
