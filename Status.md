@@ -9,7 +9,7 @@ GCC 4.8 | [![Build status](https://badge.buildkite.com/5c3fd242c27b364186eef1343
 GCC 4.9 | [![Build status](https://badge.buildkite.com/416f6c1e57c061a355dcbadb7553dc1ead225c22ce4081231f.svg)](https://buildkite.com/intel/gcc-5-dot-x) | &#10004; | &#10004;
 GCC 5.x | [![Build status](https://badge.buildkite.com/416f6c1e57c061a355dcbadb7553dc1ead225c22ce4081231f.svg)](https://buildkite.com/intel/gcc-5-dot-x) | &#10004; | &#10008;
 GCC 6.3 | [![Build status](https://badge.buildkite.com/3763eac2100de77bc6b2cc983745a602835fc2a3efbd482827.svg)](https://buildkite.com/intel/gcc-6-dot-3) | &#10004; | &#10008;
-GCC 7.1 | [![Build status](https://badge.buildkite.com/2e962d4cfc7ddb10a6cd6c27b0d8033edf179a799e156cb363.svg)](https://buildkite.com/intel/gcc-7-dot-1) | &#10004; | &#10004;
+GCC 7.2 | [![Build status](https://badge.buildkite.com/2e962d4cfc7ddb10a6cd6c27b0d8033edf179a799e156cb363.svg)](https://buildkite.com/intel/gcc-7-dot-2) | &#10004; | &#10004;
 Travis CI | [![Build status](https://travis-ci.org/hfp/libxsmm.svg?branch=master)](https://travis-ci.org/hfp/libxsmm) | &#10004; | &#10004;
 
 Name | Status | Release | Master
