@@ -1,3 +1,5 @@
+The status (as shown below) is auto-updated for every commit of LIBXSMM. The Travis CI test set covers a broad range and most facilities of LIBXSMM, and it runs on the Travis cloud infrastructure (typically on hardware with fairly older capabilities) as well as on dedicated hardware (up to AVX-512 capable systems). The DNN-tests are using the [DNN code samples](https://github.com/hfp/libxsmm/tree/master/samples/dnn) and the tests are covering the full range of supported hardware (including the fallback code-paths).
+
 Name | Status | Release | Master
 -----|--------|---------|-------
 Intel 2014 | [![Build status](https://badge.buildkite.com/50789cf8d9579541e5ab5882a99a765ee3590dc966ecf3eccc.svg)](https://buildkite.com/intel/intel-2014) | &#10004; | &#10004;
