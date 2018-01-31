@@ -13,7 +13,7 @@ In addition, `BLAS=0` may be supplied (since Cygwin does not seem to provide BLA
 
 ### PGI
 
-There is apparently no support for GCC's new- or old-style atomics (v17.10). On the other hand, LIBXSMM lacks support for C99 atomics. Instead of disabling foundational synchronization support (`THREADS=0`) with PGI's C-compiler (pgcc), the C++ compiler (pgc++) may be used (`CC`):
+There is apparently no support for GCC's new- or old-style atomics (PGI C Compiler v17.10). On the other hand, LIBXSMM does not support C11 atomics. Instead of disabling foundational synchronization support (`THREADS=0`) for the PGI C-compiler (`pgcc`), or trying to rely on the C++ compiler (`CC=pgc++` appears to carry some atomic support), the current solution is to *not* use atomic instructions. This (dangerous) fall-back has been enabled in LIBXSMM because the PGI C Compiler appears to magically use atomic instructions (likely based on `volatile` variables). In the end, the support for PGI looks normally (at least in terms of `make`):
 
 ```bash
 make \
