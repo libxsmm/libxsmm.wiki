@@ -1,6 +1,6 @@
 ### MinGW
 
-It is convenient to use MinGW as hosted by the Cygwin environment. The "native" MinGW environment has not been tested but should work similarly. Of course, Cygwin (non-MinGW) also works normally.
+It is convenient to use MinGW as hosted by the Cygwin environment. The "native" MinGW environment has not been tested, but it should work similarly. Of course, Cygwin (non-MinGW) also works normally.
 
 ```bash
 make EFLAGS=-fno-asynchronous-unwind-tables \
@@ -9,7 +9,7 @@ make EFLAGS=-fno-asynchronous-unwind-tables \
   FC=x86_64-w64-mingw32-gfortran
 ```
 
-To run tests, `BLAS=0` may be supplied (since Cygwin does not seem to provide BLAS-bits for the MinGW part). However, this may be different for "native" MinGW, or can be fixed by supplying a BLAS library somehow else.
+Building DLLs (STATIC=0) yields a SEGFAULT (Binutils). To run tests, `BLAS=0` may be supplied (since Cygwin does not seem to provide BLAS-bits for the MinGW part). However, this may be different for "native" MinGW, or can be fixed by supplying a BLAS library somehow else.
 
 ### BSD
 
