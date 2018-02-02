@@ -1,6 +1,6 @@
 ### MinGW
 
-It is certainly easier to use MinGW as hosted by the Cygwin environment. Cygwin (non-MinGW) works "normally", and no fix-up is needed.
+It is convenient to use MinGW as hosted by the Cygwin environment. The "native" MinGW environment has not been tested but should work similarly. Of course, Cygwin (non-MinGW) also works normally.
 
 ```bash
 make EFLAGS=-fno-asynchronous-unwind-tables \
@@ -9,11 +9,21 @@ make EFLAGS=-fno-asynchronous-unwind-tables \
   FC=x86_64-w64-mingw32-gfortran
 ```
 
-In addition, `BLAS=0` may be supplied (since Cygwin does not seem to provide BLAS-bits for the MinGW part). However, this may be different for "native" MinGW, or can be fixed by supplying a BLAS library somehow else.
+To run tests, `BLAS=0` may be supplied (since Cygwin does not seem to provide BLAS-bits for the MinGW part). However, this may be different for "native" MinGW, or can be fixed by supplying a BLAS library somehow else.
+
+### BSD
+
+There is no reason for LIBXSMM to not work on BSD since OSX is fully supported and validated (and known to be related to BSD).
+
+```bash
+bash
+gmake
+```
+Attempt to run the tests `gmake tests` requires a LAPACK/BLAS installation unless `BLAS=0` is given.
 
 ### PGI
 
-There is apparently no support for GCC's new- or old-style atomics (PGI C Compiler v17.10). On the other hand, LIBXSMM does not support C11 atomics. Instead of disabling foundational synchronization support (`THREADS=0`) for the PGI C-compiler (`pgcc`), or trying to rely on the C++ compiler (`CC=pgc++` appears to carry some atomic support), the current solution is to *not* use atomic instructions. This (dangerous) fall-back has been enabled in LIBXSMM because the PGI C Compiler appears to magically use atomic instructions (likely based on `volatile` variables). In the end, the support for PGI looks normally (at least in terms of `make`):
+The PGI compiler suite is occassionally test. It just works normally:
 
 ```bash
 make \
