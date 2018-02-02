@@ -28,7 +28,7 @@ The above command runs the entire collection (".travis.sh 0"). However, one test
 ./.travis.sh 1
 ```
 
-The suite itself can be also selected. For example, some DNN tests are described in `.test-dnn.yml`.
+The suite itself can be also selected. For example, some DNN tests are described in `.test-dnn.yml`:
 
 ```bash
 TESTSET=test-dnn ./.travis.sh
@@ -40,4 +40,4 @@ In general, all key-value pairs valid for LIBXSMM's `make` can be given as part 
 AVX=3 MIC=0 TESTSET=test-dnn ./.travis.sh
 ```
 
-Please note, the suite/test itself may be comprised of key-values taking precedence.
+Please note, the suite/test itself may be comprised of key-value pairs that take precedence.
