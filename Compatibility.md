@@ -1,6 +1,6 @@
 ### Linux
 
-All Linux distributions are meant to be fully supported. Please [report](https://github.com/hfp/libxsmm/issues/new) any compatibility issue.
+All Linux distributions are meant to be fully supported (please [report](https://github.com/hfp/libxsmm/issues/new) any compatibility issue). A shared library (STATIC=0) necessarily implies some performance hit when accessing thread-local memory (contended multicore execution). The GNU Compiler Collection prior to v4.9 may imply performance hits in some CPUID-dispatched code paths (non-JIT). This can be mitigated by supplying AVX=2, however this limits a broader deployment (Linux distributions, etc.).
 
 ### CRAY
 
