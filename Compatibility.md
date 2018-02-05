@@ -45,11 +45,11 @@ There is no reason for LIBXSMM to not work on BSD since OSX is fully supported a
 bash
 gmake
 ```
-Attempt to run the tests `gmake tests` requires a LAPACK/BLAS installation unless `BLAS=0` is given.
+An attempt to run the [tests](https://github.com/hfp/libxsmm/wiki/Validation) may aks for a LAPACK/BLAS installation (unless `BLAS=0` is given).
 
 ### PGI
 
-The PGI compiler suite is occassionally test. It just works normally:
+The PGI compiler suite is occassionally tested, and it just works normally:
 
 ```bash
 make \
