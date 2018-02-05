@@ -33,6 +33,10 @@ make EFLAGS=-fno-asynchronous-unwind-tables \
 
 To run tests, `BLAS=0` may be supplied (since Cygwin does not seem to provide BLAS-bits for the MinGW part). However, this may be different for "native" MinGW, or can be fixed by supplying a BLAS library somehow else.
 
+### OSX
+
+LIBXSMM for OSX is fully supported (i.e., it qualifies a release). It is the default to rely on Apple's Clang based (platform-)compiler ("gcc"), to use the actual GCC, or to rely on the Intel Compiler for OSX.
+
 ### BSD
 
 There is no reason for LIBXSMM to not work on BSD since OSX is fully supported and validated (and known to be related to BSD).
