@@ -14,13 +14,15 @@ The compatibility settings imply minor issues when using the CRAY compiler: full
 
 ### Windows
 
+#### Microsoft Windows
+
 Microsoft Windows is [supported](https://github.com/hfp/libxsmm/wiki/Q&A#what-operating-systems-are-covered-by-libxsmm-and-what-about-microsoft-windows) using the Microsoft Visual Studio environment (no `make`). It is advised to review the build settings, however the following configurations are available: `debug`, `release`, and release mode with `symbols`. JIT-code generations is enabled but limited to the MM domain (GEMM kernels and matcopy kernels; no transpose kernels). Moreover, GEMM kernels with prefetch signature remain as non-prefetch kernels i.e., prefetch locations are ignored due to the effort of fully supporting the Windows calling convention.
 
-### Cygwin
+#### Cygwin
 
 Cygwin (non-MinGW) is fully supported. However, building DLLs (STATIC=0) may yield a SEGFAULT (Binutils). Please note, that all limitations of Microsoft Windows apply.
 
-### MinGW
+#### MinGW
 
 The "native" MinGW environment has not been tested, but rather the Cygwin-hosted bits of MinGW. Building DLLs (STATIC=0) yields a SEGFAULT similar to Cygwin (Binutils). Please note, that all limitations of Microsoft Windows apply.
 
