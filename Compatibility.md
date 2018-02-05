@@ -1,6 +1,28 @@
+### Linux
+
+All Linux distributions are meant to be fully supported. Please [report](https://github.com/hfp/libxsmm/issues/new) any compatibility issue.
+
+### CRAY
+
+The CRAY Compiling Environment (CCE) is supported: the Intel Compiler as well as the GNU Compiler Collections are detected even when invoked per CCE, and the CRAY compiler is supported per generic build flags ("make COMPATIBLE=1"). In any case, the CCE may suppress to build a shared library (`STATIC=0`).
+
+```bash
+make CXX=CC CC=cc FC=ftn
+```
+
+The compatibility settings imply minor issues when using the CRAY compiler: full control and [customization](http://libxsmm.readthedocs.io/libxsmm_tune/) is not implemented, enabling symbols (`SYM=1`) appears to imply an unoptimized debug/non-release build due to the `-g` flag being present. Some sample codes/benchmarks enable symbols but are meant to not enable debug builds. The LIBXSMM library however is built without symbols by default.
+
+### Windows
+
+Microsoft Windows is supported using the Microsoft Visual Studio environment (no `make`). It is advised to review the build settings, however the following configurations are available: `debug`, `release`, and release mode with `symbols`. JIT-code generations is enabled but limited to the MM domain (GEMM kernels and matcopy kernels; no transpose kernels). Moreover, GEMM kernels with prefetch signature remain as non-prefetch kernels i.e., prefetch locations are ignored due to the effort of fully supporting the Windows calling convention.
+
+### Cygwin
+
+Cygwin (non-MinGW) is fully supported. However, building DLLs (STATIC=0) may yield a SEGFAULT (Binutils). Please note, that all limitations of Microsoft Windows apply.
+
 ### MinGW
 
-It is convenient to use MinGW as hosted by the Cygwin environment. The "native" MinGW environment has not been tested, but it should work similarly. Of course, Cygwin (non-MinGW) also works normally. However, building DLLs (STATIC=0) yields a SEGFAULT in case of MinGW and Cygwin (Binutils).
+The "native" MinGW environment has not been tested, but rather the Cygwin-hosted bits of MinGW. Building DLLs (STATIC=0) yields a SEGFAULT similar to Cygwin (Binutils). Please note, that all limitations of Microsoft Windows apply.
 
 ```bash
 make EFLAGS=-fno-asynchronous-unwind-tables \
