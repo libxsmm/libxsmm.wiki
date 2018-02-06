@@ -51,7 +51,7 @@ An attempt to run the [tests](https://github.com/hfp/libxsmm/wiki/Validation) ma
 
 ### PGI
 
-The PGI compiler suite is occassionally tested. The PGI-supplied intrinsics header for C appears to be broken, hence static code paths based on intrinsics rely on fall-code.
+The PGI compiler suite is occassionally tested. The PGI-supplied intrinsics header does not compile as C++ code, hence using LIBXSMM in header-only form (with a C++ application) takes a performance hit.
 
 ```bash
 make \
