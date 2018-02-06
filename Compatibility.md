@@ -1,22 +1,22 @@
 ### Linux
 
-All Linux distributions are meant to be fully supported (please [report](https://github.com/hfp/libxsmm/issues/new) any compatibility issue). A shared library (STATIC=0) necessarily implies some performance hit when accessing thread-local memory (contended multicore execution). The GNU Compiler Collection prior to v4.9 may imply performance hits in some CPUID-dispatched code paths (non-JIT). This can be mitigated by supplying AVX=2, however this limits a broader deployment (Linux distributions, etc.).
+All Linux distributions are meant to be fully supported (please [report](https://github.com/hfp/libxsmm/issues/new) any compatibility issue). A shared library (STATIC=0) necessarily implies some performance hit when accessing thread-local memory (contended multicore execution). The GNU Compiler Collection prior to v4.9 may imply performance hits in some CPUID-dispatched code paths (non-JIT).
 
 ### CRAY
 
-The CRAY Compiling Environment (CCE) is supported: the Intel Compiler as well as the GNU Compiler Collections are detected even when invoked per CCE, and the CRAY compiler is supported per generic build flags ("make COMPATIBLE=1"). In any case, the CCE may suppress to build a shared library (`STATIC=0`).
+In addition to the regular Linux support, The CRAY Compiling Environment (CCE) is supported: the Intel Compiler as well as the GNU Compiler Collections are detected even when invoked per CCE, and the CRAY compiler is supported per generic build flags ("make COMPATIBLE=1"). The CCE may suppress to build a shared library (`STATIC=0`), which also affects the TRACE facility (requires dynamic linkage even for static archives).
 
 ```bash
 make CXX=CC CC=cc FC=ftn
 ```
 
-The compatibility settings imply minor issues when using the CRAY compiler: full control and [customization](http://libxsmm.readthedocs.io/libxsmm_tune/) is not implemented, enabling symbols (`SYM=1`) appears to imply an unoptimized debug/non-release build due to the `-g` flag being present. Some sample codes/benchmarks enable symbols but are meant to not enable debug builds. The LIBXSMM library however is built without symbols by default.
+The compatibility settings imply minor issues when using the CRAY compiler: full control and [customization](http://libxsmm.readthedocs.io/libxsmm_tune/) is not implemented, enabling symbols (`SYM=1`) appears to imply an unoptimized debug-build (due to the `-g` flag being present). Some sample codes/benchmarks enable symbols but are meant to not enable debug-code. The LIBXSMM library however is built without symbols by default.
 
 ### Windows
 
 #### Microsoft Windows
 
-Microsoft Windows is [supported](https://github.com/hfp/libxsmm/wiki/Q&A#what-operating-systems-are-covered-by-libxsmm-and-what-about-microsoft-windows) using the Microsoft Visual Studio environment (no `make`). It is advised to review the build settings, however the following configurations are available: `debug`, `release`, and release mode with `symbols`. JIT-code generations is enabled but limited to the MM domain (GEMM kernels and matcopy kernels; no transpose kernels). Moreover, GEMM kernels with prefetch signature remain as non-prefetch kernels i.e., prefetch locations are ignored due to the effort of fully supporting the Windows calling convention.
+Microsoft Windows is [supported](https://github.com/hfp/libxsmm/wiki/Q&A#what-operating-systems-are-covered-by-libxsmm-and-what-about-microsoft-windows) using the Microsoft Visual Studio environment (no `make`). It is advised to review the build settings, however the following configurations are available: `debug`, `release`, and release mode with `symbols`. JIT-code generation is enabled but limited to the MM domain (GEMM kernels and matcopy kernels; no transpose kernels). GEMM kernels with prefetch signature remain as non-prefetch kernels i.e., prefetch locations are ignored due to the effort of fully supporting the Windows calling convention. The SpMM is enabled for JIT-code generation, but has not been tested.
 
 #### Cygwin
 
@@ -37,7 +37,7 @@ To run tests, `BLAS=0` may be supplied (since Cygwin does not seem to provide BL
 
 ### OSX
 
-LIBXSMM for OSX is fully supported (i.e., it qualifies a release). It is the default to rely on Apple's Clang based (platform-)compiler ("gcc"), to use the actual GCC, or to rely on the Intel Compiler for OSX.
+LIBXSMM for OSX is fully supported (i.e., it qualifies a release). The default is to rely on Apple's Clang based (platform-)compiler ("gcc"). However, the actual GCC as well as the Intel Compiler for OSX can be used.
 
 ### BSD
 
@@ -51,7 +51,7 @@ An attempt to run the [tests](https://github.com/hfp/libxsmm/wiki/Validation) ma
 
 ### PGI
 
-The PGI compiler suite is occassionally tested, and it just works normally:
+The PGI compiler suite is occassionally tested. The PGI-supplied intrinsics header for C appears to be broken, hence static code paths based on intrinsics rely on fall-code.
 
 ```bash
 make \
