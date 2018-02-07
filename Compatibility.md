@@ -22,9 +22,9 @@ Microsoft Windows is [supported](https://github.com/hfp/libxsmm/wiki/Q&A#what-op
 
 Cygwin (non-MinGW) is fully supported. However, building DLLs (STATIC=0) may yield a SEGFAULT (Binutils). Please note, that all limitations of Microsoft Windows apply.
 
-#### MinGW
+#### MinGW/Cygwin
 
-The "native" MinGW environment has not been tested, but rather the Cygwin-hosted bits of MinGW. Building DLLs (STATIC=0) yields a SEGFAULT similar to Cygwin (Binutils). Please note, that all limitations of Microsoft Windows apply.
+This is about the Cygwin-hosted bits of MinGW. Building DLLs (STATIC=0) yields a SEGFAULT similar to Cygwin (Binutils). Please note, that all limitations of Microsoft Windows apply.
 
 ```bash
 make EFLAGS=-fno-asynchronous-unwind-tables \
@@ -34,6 +34,10 @@ make EFLAGS=-fno-asynchronous-unwind-tables \
 ```
 
 To run tests, `BLAS=0` may be supplied (since Cygwin does not seem to provide BLAS-bits for the MinGW part). However, this may be different for "native" MinGW, or can be fixed by supplying a BLAS library somehow else.
+
+#### MinGW
+
+This is about the "native" MinGW environment. Please note, there is the original [MinGW](www.mingw.org/) as well as a [fork](https://mingw-w64.org/) (made in 2007) to support 64-bit applications. Here, the [MSYS2 installer](http://www.msys2.org/) has been used.
 
 ### OSX
 
