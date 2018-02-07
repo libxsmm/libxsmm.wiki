@@ -20,11 +20,15 @@ Microsoft Windows is [supported](https://github.com/hfp/libxsmm/wiki/Q&A#what-op
 
 #### Cygwin
 
-Cygwin (non-MinGW) is fully supported. However, building DLLs (STATIC=0) may yield a SEGFAULT (Binutils). Please note, that all limitations of Microsoft Windows apply.
+Cygwin (non-MinGW) is fully supported. Please note, that all limitations of Microsoft Windows apply.
+
+```bash
+make
+```
 
 #### MinGW/Cygwin
 
-This is about the Cygwin-hosted bits of MinGW. Building DLLs (STATIC=0) yields a SEGFAULT similar to Cygwin (Binutils). The `-fno-asynchronous-unwind-tables` compiler flag is automatically applied. Please note, that all limitations of Microsoft Windows apply.
+This is about the Cygwin-hosted bits of MinGW. The `-fno-asynchronous-unwind-tables` compiler flag is automatically applied. Please note, that all limitations of Microsoft Windows apply.
 
 ```bash
 make \
@@ -37,7 +41,7 @@ To run tests, `BLAS=0` may be supplied (since Cygwin does not seem to provide BL
 
 #### MinGW
 
-This is about the "native" MinGW environment. Please note, there is the original [MinGW](www.mingw.org/) as well as a [fork](https://mingw-w64.org/) (made in 2007) to support 64-bit applications. Here, the [MSYS2 installer](http://www.msys2.org/) (scroll down on that page to see the full installation instructions) has been used (see the [details](https://github.com/msys2/msys2/wiki/MSYS2-installation) on how to install missing packages).
+This is about the "native" MinGW environment. Please note, there is the original [MinGW](www.mingw.org/) as well as a [fork](https://mingw-w64.org/) (made in 2007). The latter of which can target Windows 64-bit. Here, the [MSYS2 installer](http://www.msys2.org/) (scroll down on that page to see the full installation instructions) has been used (see the [details](https://github.com/msys2/msys2/wiki/MSYS2-installation) on how to install missing packages).
 
 ```bash
 pacman -S msys/make msys/python msys/diffutils \
@@ -45,10 +49,9 @@ pacman -S msys/make msys/python msys/diffutils \
   mingw64/mingw-w64-x86_64-openblas
 ```
 
-Similar to Cygwin, the `-fno-asynchronous-unwind-tables` flag is automatically applied. In contrast to the Cygwin-based Binutils, Dynamic Link Libraries (DLLs) can be build successfully (STATIC=0).
+Similar to Cygwin/MinGW, the `-fno-asynchronous-unwind-tables` flag is automatically applied.
 
 ```bash
-make STATIC=0
 make
 ```
 
