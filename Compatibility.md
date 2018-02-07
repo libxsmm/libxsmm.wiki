@@ -24,10 +24,10 @@ Cygwin (non-MinGW) is fully supported. However, building DLLs (STATIC=0) may yie
 
 #### MinGW/Cygwin
 
-This is about the Cygwin-hosted bits of MinGW. Building DLLs (STATIC=0) yields a SEGFAULT similar to Cygwin (Binutils). Building a static library needs `EFLAGS=-fno-asynchronous-unwind-tables`. Please note, that all limitations of Microsoft Windows apply.
+This is about the Cygwin-hosted bits of MinGW. Building DLLs (STATIC=0) yields a SEGFAULT similar to Cygwin (Binutils). The `-fno-asynchronous-unwind-tables` compiler flag is automatically applied. Please note, that all limitations of Microsoft Windows apply.
 
 ```bash
-make EFLAGS=-fno-asynchronous-unwind-tables \
+make \
   CXX=x86_64-w64-mingw32-g++ \
   CC=x86_64-w64-mingw32-gcc \
   FC=x86_64-w64-mingw32-gfortran
@@ -45,11 +45,11 @@ pacman -S msys/make msys/python msys/diffutils \
   mingw64/mingw-w64-x86_64-openblas
 ```
 
-Building a static library needs `EFLAGS=-fno-asynchronous-unwind-tables`. In contrast to the Cygwin-based Binutils, Dynamic Link Libraries (DLLs) can be build successfully (STATIC=0).
+Similar to Cygwin, the `-fno-asynchronous-unwind-tables` flag is automatically applied. In contrast to the Cygwin-based Binutils, Dynamic Link Libraries (DLLs) can be build successfully (STATIC=0).
 
 ```bash
-make EFLAGS=-fno-asynchronous-unwind-tables
 make STATIC=0
+make
 ```
 
 ### OSX
