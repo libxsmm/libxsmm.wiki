@@ -43,11 +43,14 @@ This is about the "native" MinGW environment. Please note, there is the original
 pacman -S msys/make msys/python msys/diffutils \
   mingw64/mingw-w64-x86_64-gcc mingw64/mingw-w64-x86_64-gcc-fortran \
   mingw64/mingw-w64-x86_64-openblas
-make EFLAGS=-fno-asynchronous-unwind-tables
-make STATIC=0
 ```
 
 Building a static library needs `EFLAGS=-fno-asynchronous-unwind-tables`. In contrast to the Cygwin-based Binutils, Dynamic Link Libraries (DLLs) can be build successfully (STATIC=0).
+
+```bash
+make EFLAGS=-fno-asynchronous-unwind-tables
+make STATIC=0
+```
 
 ### OSX
 
