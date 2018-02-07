@@ -39,6 +39,13 @@ To run tests, `BLAS=0` may be supplied (since Cygwin does not seem to provide BL
 
 This is about the "native" MinGW environment. Please note, there is the original [MinGW](www.mingw.org/) as well as a [fork](https://mingw-w64.org/) (made in 2007) to support 64-bit applications. Here, the [MSYS2 installer](http://www.msys2.org/) (scroll down on that page to see the full installation instructions) has been used (see the [details](https://github.com/msys2/msys2/wiki/MSYS2-installation) on how to install missing packages).
 
+```bash
+pacman -S msys/make msys/python msys/diffutils \
+  mingw64/mingw-w64-x86_64-gcc mingw64/mingw-w64-x86_64-gcc-fortran \
+  mingw64/mingw-w64-x86_64-openblas
+make
+```
+
 ### OSX
 
 LIBXSMM for OSX is fully supported (i.e., it qualifies a release). The default is to rely on Apple's Clang based (platform-)compiler ("gcc"). However, the actual GCC as well as the Intel Compiler for OSX can be used.
