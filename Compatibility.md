@@ -4,7 +4,7 @@ All Linux distributions are meant to be fully supported (please [report](https:/
 
 ### CRAY
 
-In addition to the regular Linux support, The CRAY Compiling Environment (CCE) is supported: the Intel Compiler as well as the GNU Compiler Collections are detected even when invoked per CCE, and the CRAY compiler is supported per generic build flags ("make COMPATIBLE=1"). The CCE may suppress to build a shared library (`STATIC=0`), which also affects the TRACE facility (requires dynamic linkage even for static archives).
+In addition to the regular Linux support, The CRAY Compiling Environment (CCE) is supported: the Intel Compiler as well as the GNU Compiler Collection are detected even when invoked per CCE, and the CRAY compiler is supported per generic build flags ("make COMPATIBLE=1"). The CCE may suppress to build a shared library (`STATIC=0`), which also affects the TRACE facility (requires dynamic linkage even for static archives).
 
 ```bash
 make CXX=CC CC=cc FC=ftn
@@ -41,7 +41,7 @@ To run tests, `BLAS=0` may be supplied (since Cygwin does not seem to provide BL
 
 #### MinGW
 
-This is about the "native" MinGW environment. Please note, there is the original [MinGW](www.mingw.org/) as well as a [fork](https://mingw-w64.org/) (made in 2007). The latter of which can target Windows 64-bit. Here, the [MSYS2 installer](http://www.msys2.org/) (scroll down on that page to see the full installation instructions) has been used (see the [details](https://github.com/msys2/msys2/wiki/MSYS2-installation) on how to install missing packages).
+This is about the "native" MinGW environment. Please note, there is the original [MinGW](www.mingw.org/) as well as a [fork](https://mingw-w64.org/) (made in 2007). Both of which can target Windows 64-bit. Here, the [MSYS2 installer](http://www.msys2.org/) (scroll down on that page to see the full installation instructions) has been used (see the [details](https://github.com/msys2/msys2/wiki/MSYS2-installation) on how to install missing packages).
 
 ```bash
 pacman -S msys/make msys/python msys/diffutils \
