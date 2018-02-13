@@ -1,4 +1,4 @@
-## Basic Tests
+### Basic Tests
 
 To run basic [tests](http://libxsmm.readthedocs.io/#classic-library-abi):
 
@@ -14,7 +14,7 @@ make STATIC=0 tests
 
 There is actually a whole collections of test targets available (`test-cp2k`, `test-cpp`, `test-nek`). However, it is then better to rely on test-suites.
 
-## Test Suites
+### Test Suites
 
 It is possible to run tests similar to LIBXSMM's continuous integration tests ([https://travis-ci.org/hfp/libxsmm](https://travis-ci.org/hfp/libxsmm)):
 
