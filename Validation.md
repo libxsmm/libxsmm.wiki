@@ -12,7 +12,7 @@ Remember: a set of key-value pairs represents a single unique (re-)build (and te
 make STATIC=0 tests
 ```
 
-There is actually a whole collections of test targets available (`test-cp2k`, `test-cpp`, `test-nek`). However, it is then better to rely on test-suites.
+There is actually a whole collection of test targets available (`test-cp2k`, `test-cpp`, `test-nek`). However, it is then better to rely on test-suites.
 
 ### Test Suites
 
