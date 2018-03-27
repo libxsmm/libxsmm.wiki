@@ -12,9 +12,6 @@ In the last years, new workloads such as deep learning and more specifically con
 ### What about "medium-sized" and big(ger) matrix multiplications?
 A more recent addition are GEMM routines, which are parallelized using OpenMP (`libxsmm_?gemm_omp`). These routines leverage the same specialized kernel routines as the small matrix multiplications, in-memory code generation (JIT), and automatic code/parameter dispatch but they implement a tile-based multiplication scheme i.e., a scheme that is suitable for larger problem-sizes. For *Alpha*, *Beta*, *TransA*, and *TransB*, the limitations of the small matrix multiplication kernels apply. More details can be found in the [description of the xgemm sample code](https://github.com/hfp/libxsmm/tree/master/samples/xgemm#xgemm-tiled-gemm-routines).
 
-### Does LIBXSMM have support for GEMV?
-The library generates near optimal code when using N=1. For example, building with `make M=16 N=1 K=16 AVX=2` and inspecting the assembly (build directory) or dumping/disassembling the JIT code (see reference documentation) shows the minimum number of load/store instructions. Given that GEMV is a memory bound operation, this is a strong sign of good code quality. LIBXSMM selects from multiple microkernels (specific for each ISA extension) by using a fixed scheme/heuristic, which does something reasonable for the case of `N=1`. The sample code under [samples/smm](https://github.com/hfp/libxsmm/blob/master/samples/smm) provides ready to use benchmark driver that help to compare the performance with LAPACK/BLAS as well as considering different schemes to stream the operands (batched GEMM/GEMV).
-
 ### How to determine whether an application can benefit from using LIBXSMM or not?
 Given the application uses BLAS to carry out matrix multiplications, one may use the [Call Wrapper](#call-wrapper), and measure the application performance e.g., time to solution. However, the latter can significantly improve when using LIBXSMM's API directly. To check whether there are applicable GEMM-calls, the [Verbose Mode](#verbose-mode) can help to collect an insight. Further, when an application uses [Intel&#160;MKL&#160;11.2](https://registrationcenter.intel.com/en/forms/?productid=2558) (or higher), then running the application with the environment variable MKL_VERBOSE=1 (`env MKL_VERBOSE=1 ./workload > verbose.txt`) can collect a similar insight (`grep -a "MKL_VERBOSE DGEMM(N,N" verbose.txt | cut -d'(' -f2 | cut -d, -f3-5"`).
 
@@ -25,8 +22,18 @@ One may have a look at https://github.com/hfp/libxsmm/issues/120#issuecomment-26
 * Minor versions may break binary compatibility of recently introduced features.
 * Update and patch versions are *meant* to be binary compatible ("guarantee").
 
+### I am running a prebuilt CP2K version, is it using LIBXSMM and which version is it?
+This can be easily determined using the environment variable `LIBXSMM_VERBOSE=2` (or higher verbosity). It is not even required to use an input or workload since the information in question is presented when the program terminates. For example:
+
+```
+LIBXSMM_VERSION=master-1.9-7
+```
+
 ### What Operating Systems are covered by LIBXSMM, and what about Microsoft Windows?
 The answer here focuses on the actual runtime support rather than the supported compiler tool chains used to build the library. All flavors of Linux are supported (if the library was successfully built), which includes installations running a security-hardened Linux kernel (SELinux). The Apple OS (OSX) is supported, which also includes more recent SIP-enabled versions (System Integrity Protection). The BSD OS is likely supported, but building the library is only occasionally validated. Microsoft Windows is supported for non-JIT operation, and for most (e.g., GEMM and MATCOPY) of the JIT-kernels (prefetch signature is not supported). There is currently no support for JIT in the DNN domain (no further check is performed i.e., crash at runtime). See also [issue #71](https://github.com/hfp/libxsmm/issues/71).
+
+### Does LIBXSMM have support for GEMV?
+The library generates near optimal code when using N=1. For example, building with `make M=16 N=1 K=16 AVX=2` and inspecting the assembly (build directory) or dumping/disassembling the JIT code (see reference documentation) shows the minimum number of load/store instructions. Given that GEMV is a memory bound operation, this is a strong sign of good code quality. LIBXSMM selects from multiple microkernels (specific for each ISA extension) by using a fixed scheme/heuristic, which does something reasonable for the case of `N=1`. The sample code under [samples/smm](https://github.com/hfp/libxsmm/blob/master/samples/smm) provides ready to use benchmark driver that help to compare the performance with LAPACK/BLAS as well as considering different schemes to stream the operands (batched GEMM/GEMV).
 
 ### What about complex and mixed types?
 This question refers to the following kind of element type of the GEMM interface of LIBXSMM:
