@@ -41,3 +41,20 @@ AVX=3 MIC=0 TESTSET=test-dnn scripts/tool_test.sh
 ```
 
 Please note, the suite/test itself may be comprised of key-value pairs that take precedence.
+
+### Continuous Integration (CI)
+
+The `tool_test.sh` script is included in repository archives and releases i.e., it works for non-repository folders. In contrast, the CI use case relies on the Git command being present and the folder being a Git-clone.
+
+Functionality
+
+* `[skip ci]` as part of a commit message will not trigger the CI agents, and tests are skipped for such a commit.
+* `[full ci]` as part of a commit message will trigger a full test even if the setup uses the "Fast CI" option.
+
+The "Fast CI" option is enabled per filename given as 2nd command line argument:
+
+```bash
+scripts/tool_test.sh 1 .fullci
+```
+
+In the above example, a file named `.fullci` may contain path/file patterns (wildcard format) triggering a full test if the files changed by the commit match any of the patterns.
