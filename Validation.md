@@ -42,7 +42,7 @@ AVX=3 MIC=0 TESTSET=test-dnn scripts/tool_test.sh
 
 Please note, the suite/test itself may be comprised of key-value pairs that take precedence.
 
-### CI
+### CI Tests
 
 The `tool_test.sh` script is included in repository archives and releases i.e., it works for non-repository folders. In contrast, the Continuous Integration (CI) use case relies on the Git command being present and the folder being a Git-clone.
 
