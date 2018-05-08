@@ -5,7 +5,7 @@ Name | Status | Release | Master
 Intel legacy | [![Build status](https://badge.buildkite.com/50789cf8d9579541e5ab5882a99a765ee3590dc966ecf3eccc.svg)](https://buildkite.com/intel/intel-legacy) | &#10004; | &#10004;
 Intel older | [![Build status](https://badge.buildkite.com/92cef709f74713e293f30cc9fc16eb31ac6e51a96dd7cd0afe.svg)](https://buildkite.com/intel/intel-older) | &#10004; | &#10008;
 Intel current | [![Build status](https://badge.buildkite.com/63b5dc4095f460f1c011ae782f8e67ec0b8a6a9732d8abe3c7.svg)](https://buildkite.com/intel/intel-current) | &#10004; | &#10004;
-Clang older | [![Build status](https://badge.buildkite.com/9049e809bc25ec244525a66daf085492dc9b13bdd457e1f727.svg)](https://buildkite.com/intel/clang-older) | &#10004; | &#10004;
+Clang older | [![Build status](https://badge.buildkite.com/9049e809bc25ec244525a66daf085492dc9b13bdd457e1f727.svg)](https://buildkite.com/intel/clang-older) | &#10004; | &#10008;
 Clang current | [![Build status](https://badge.buildkite.com/dafe7b363a2e66f7d5c9087f074f3eceb69b9aae4278202fd7.svg)](https://buildkite.com/intel/clang-current) | &#10004; | &#10004;
 GCC older | [![Build status](https://badge.buildkite.com/5c3fd242c27b364186eef1343f3d2229d6267f2e23cfc95902.svg)](https://buildkite.com/intel/gcc-older) | &#10004; | &#10004;
 GCC current | [![Build status](https://badge.buildkite.com/2e962d4cfc7ddb10a6cd6c27b0d8033edf179a799e156cb363.svg)](https://buildkite.com/intel/gcc-current) | &#10004; | &#10004;
