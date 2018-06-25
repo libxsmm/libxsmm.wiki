@@ -12,11 +12,11 @@ Remember: a set of key-value pairs represents a single unique (re-)build (and te
 make STATIC=0 tests
 ```
 
-There is actually a whole collection of test targets available (`test-cp2k`, `test-cpp`, `test-nek`). However, it is then better to rely on test-suites.
+There is a whole collection of test targets available (`test-cp2k`, `test-cpp`, `test-nek`). However, it is then better to rely on test-suites.
 
 ### Test Suites
 
-It is possible to run tests similar to LIBXSMM's continuous integration tests ([https://travis-ci.org/hfp/libxsmm](https://travis-ci.org/hfp/libxsmm)):
+It is possible to run tests like LIBXSMM's continuous integration ([https://travis-ci.org/hfp/libxsmm](https://travis-ci.org/hfp/libxsmm)):
 
 ```bash
 scripts/tool_test.sh
