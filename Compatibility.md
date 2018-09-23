@@ -66,7 +66,7 @@ LIBXSMM for OSX is fully supported (i.e., it qualifies a release). The default i
 
 ### BSD
 
-There is no reason for LIBXSMM to not work on BSD since OSX is fully supported and validated (and known to be related to BSD).
+LIBXSMM is occasionally tested under FreeBSD. For libxsmmext, it is necessary to install OpenMP (`sudo pkg install openmp`).
 
 ```bash
 bash
