@@ -80,7 +80,7 @@ The PGI compiler suite is occasionally tested. The PGI-supplied intrinsics heade
 
 ```bash
 make \
-  CXX=/opt/pgi/linux86-64/17.10/bin/pgc++ \
-  CC=/opt/pgi/linux86-64/17.10/bin/pgcc \
-  FC=/opt/pgi/linux86-64/17.10/bin/pgf95
+  CXX=/opt/pgi/linux86-64/2018/bin/pgc++ \
+  CC=/opt/pgi/linux86-64/2018/bin/pgcc \
+  FC=/opt/pgi/linux86-64/2018/bin/pgf95
 ```
