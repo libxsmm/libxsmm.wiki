@@ -24,7 +24,6 @@
 * [Issue #19](https://github.com/hfp/libxsmm/issues/19): Support for Alpha=-1
 * [Issue #20](https://github.com/hfp/libxsmm/issues/20): Support for arbitrary values of alpha and beta
 * [Issue #21](https://github.com/hfp/libxsmm/issues/21): Loop elimination in generated code
-* [Issue #25](https://github.com/hfp/libxsmm/issues/25): Implement streaming stores
 * [Issue #71](https://github.com/hfp/libxsmm/issues/71): Make LIBXSMM available for Microsoft Windows OS
 * [Issue #72](https://github.com/hfp/libxsmm/issues/72): Share code registry across MPI processes
 * [Issue #85](https://github.com/hfp/libxsmm/issues/85): Support the CBLAS interface
