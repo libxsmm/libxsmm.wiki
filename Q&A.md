@@ -16,11 +16,13 @@ A more recent addition are GEMM routines, which are parallelized using OpenMP (`
 Given the application uses BLAS to carry out matrix multiplications, one may use the [Call Wrapper](#call-wrapper), and measure the application performance e.g., time to solution. However, the latter can significantly improve when using LIBXSMM's API directly. To check whether there are applicable GEMM-calls, the [Verbose Mode](#verbose-mode) can help to collect an insight. Further, when an application uses [Intel&#160;MKL&#160;11.2](https://registrationcenter.intel.com/en/forms/?productid=2558) (or higher), then running the application with the environment variable MKL_VERBOSE=1 (`env MKL_VERBOSE=1 ./workload > verbose.txt`) can collect a similar insight (`grep -a "MKL_VERBOSE DGEMM(N,N" verbose.txt | cut -d'(' -f2 | cut -d, -f3-5"`).
 
 ### Is LIBXSMM compatible from version-to-version, or what is the ABI commitment?
-One may have a look at https://github.com/hfp/libxsmm/issues/120#issuecomment-264498939, but in short:
-* Binary compatibility of any sort is not tested right now, and hence does not exist.
-* Major versions are meant to break binary compatibility of an existing integration.
-* Minor versions may break binary compatibility of recently introduced features.
-* Update and patch versions are *meant* to be binary compatible ("guarantee").
+One may have a look at [Issue #120](https://github.com/hfp/libxsmm/issues/120#issuecomment-264498939) or [Issue #282](https://github.com/hfp/libxsmm/issues/282#issuecomment-485390494), but in summary:
+* Binary compatibility is not continously tested (only manually for a subset of the API namely SMM domain).
+* Major versions are likely breaking binary compatibility with existing integrations (that is typical).
+* Minor versions may break binary compatibility of recently introduced features (may not be typical).
+* Update and patch versions are binary compatible but may only be released on request (issue).
+
+LIBXSMM's API for Small Matrix Multiplications (SMMs) is considered stable, and all major known applications (e.g., CP2K, EDGE, NEK5K, and SeisSol) either rely on SMMs or are able (and want) to benefit from an improved API of any of the other domains (e.g., DL). Until at least v2.0, LIBXSMM is not able to track or even maintain binary compatiblity and hence the SONAME also goes with the semantic version. A [list of public functions](https://github.com/hfp/libxsmm/blob/master/.abi.txt) is maintained (but there is no distinction for a small subset of them that are only meant for communication between LIBXSMM and LIBXSMM/ext).
 
 ### I am running a prebuilt CP2K version, is it using LIBXSMM and which version is it?
 This can be easily determined using the environment variable `LIBXSMM_VERBOSE=2` (or higher verbosity). It is not even required to use an input or workload since the information in question is presented when the program terminates. For example:
