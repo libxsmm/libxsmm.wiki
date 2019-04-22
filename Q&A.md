@@ -17,25 +17,33 @@ Given the application uses BLAS to carry out matrix multiplications, one may use
 
 ### Is LIBXSMM compatible from version-to-version, or what is the ABI commitment?
 One may have a look at issue [#120](https://github.com/hfp/libxsmm/issues/120#issuecomment-264498939) or [#282](https://github.com/hfp/libxsmm/issues/282#issuecomment-485390494), but in summary:
-* Binary compatibility is not continously tested (only manually for a subset of the API namely SMM domain).
+* Binary compatibility is not continuously tested (only manually for a subset of the API namely SMM domain).
 * Major versions are likely breaking binary compatibility with existing integrations (that is typical).
 * Minor versions may break binary compatibility of recently introduced features (may not be typical).
 * Update and patch versions are binary compatible but may only be released on request (issue).
 
-LIBXSMM's API for Small Matrix Multiplications (SMMs) is considered stable, and all major known applications (e.g., CP2K, EDGE, NEK5K, and SeisSol) either rely on SMMs or are able (and want) to benefit from an improved API of any of the other domains (e.g., DL). Until at least v2.0, LIBXSMM is not able to track or even maintain binary compatiblity and hence the SONAME also goes with the semantic version. A [list of public functions](https://github.com/hfp/libxsmm/blob/master/.abi.txt) is maintained (but there is no distinction for a small subset of them that are only meant for communication between LIBXSMM and LIBXSMM/ext).
+LIBXSMM's API for Small Matrix Multiplications (SMMs) is considered stable, and all major known applications (e.g., CP2K, EDGE, NEK5K, and SeisSol) either rely on SMMs or are able (and want) to benefit from an improved API of any of the other domains (e.g., DL). Until at least v2.0, LIBXSMM is not able to track or even maintain binary compatibility and hence the SONAME also goes with the semantic version. A [list of public functions](https://github.com/hfp/libxsmm/blob/master/.abi.txt) is maintained (but there is no distinction for a small subset of them that are only meant for communication between LIBXSMM and LIBXSMM/ext).
 
-### I am running a prebuilt version of CP2K, is it using LIBXSMM and which version is it?
+### I am relying on a prebuilt version of CP2K (or another application), is LIBXSMM incorporated and which version is it?
 This can be determined using the environment variable `LIBXSMM_VERBOSE=2` (or higher verbosity). It is not even required to use an input or workload since the information in question is presented when the program terminates. For example:
 
 ```
-LIBXSMM_VERSION=master-1.9-7
+LIBXSMM_VERBOSE=1 exe/Linux-x86-64-intelx/cp2k.psmp
+[...]
+LIBXSMM_VERSION: release-1.11
+LIBXSMM_TARGET: clx
 ```
+
+### I am relying on a prebuilt version of an application, and I am concerned about optimal compiler flags.
+LIBXSMM uses JIT-generated code according to the CPUID of the system. This is independent of the compiler flags used to build the library. If LIBXSMM was incorporated per [classic ABI](https://libxsmm.readthedocs.io/#classic-library-abi), `LIBXSMM_DUMP_BUILD=1` environment variable allows to print build flags used for LIBXSMM at termination of the application. This output of `LIBXSMM_DUMP_BUILD=1` can yield hints about the flags used to build the application (if similar).
+
+For concerns regarding the code of an application that cannot benefit from LIBXSMM, one may have a look at the build recipes of the [XCONFIGURE](http://xconfigure.readthedocs.io/) project.
 
 ### What Operating Systems are covered by LIBXSMM, and what about Microsoft Windows?
 The answer here focuses on the actual runtime support rather than the supported compiler tool chains used to build the library. All flavors of Linux are supported (if the library was successfully built), which includes installations running a security-hardened Linux kernel (SELinux). The Apple OS (OSX) is supported, which also includes more recent SIP-enabled versions (System Integrity Protection). The BSD OS is likely supported, but building the library is only occasionally validated. Microsoft Windows is supported for non-JIT operation, and for most (e.g., GEMM and MATCOPY) of the JIT-kernels (prefetch signature is not supported). There is currently no support for JIT in the DNN domain (no further check is performed i.e., crash at runtime). See also [issue #71](https://github.com/hfp/libxsmm/issues/71).
 
-### Does LIBXSMM have support for GEMV?
-The library generates near optimal code when using N=1. For example, building with `make M=16 N=1 K=16 AVX=2` and inspecting the assembly (build directory) or dumping/disassembling the JIT code (see reference documentation) shows the minimum number of load/store instructions. Given that GEMV is a memory bound operation, this is a strong sign of good code quality. LIBXSMM selects from multiple microkernels (specific for each ISA extension) by using a fixed scheme/heuristic, which does something reasonable for the case of `N=1`. The sample code under [samples/smm](https://github.com/hfp/libxsmm/blob/master/samples/smm) provides ready to use benchmark driver that help to compare the performance with LAPACK/BLAS as well as considering different schemes to stream the operands (batched GEMM/GEMV).
+### Does LIBXSMM has some support for GEMV?
+The library generates acceptable code when using `M=1` or `N=1`. For example, building with `make M=16 N=1 K=16 AVX=2` and inspecting the assembly (build directory) or dumping/disassembling the JIT code (see reference documentation) shows the minimum number of load/store instructions. Given that GEMV is a memory bound operation, this suggests reasonable code quality. LIBXSMM selects from multiple microkernels (specific for each ISA extension) by using a fixed scheme/heuristic, which should be acceptable for GEMV. The sample code under [samples/smm](https://github.com/hfp/libxsmm/blob/master/samples/smm) provides ready-to-use benchmark drivers that can help to compare the performance with LAPACK/BLAS. Afore mentioned benchmarks exercise streaming all possible combinations of operands.
 
 ### What about complex and mixed types?
 This question refers to the following kind of element type of the GEMM interface of LIBXSMM:
