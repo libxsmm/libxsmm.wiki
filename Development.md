@@ -8,9 +8,14 @@
 * Switch to the release branch, and to merge all necessary changes.
 * Update `version.txt` (in release branch!) to the upcoming version (e.g., release-1.5.1).
 * The offline documentation should be regenerated (PDF).
-* The [homepage](http://hfp.github.io/libxsmm/) should be regenerated as well (can be postponed).
 * The version tag (release branch) matches the version in 'version.txt'.
 * The release information is drafted and ready.
+
+**Pedantic Tests**: this is an incomplete list only given by keywords as a reminder
+* Exotic configurations list: `ILP64=1` with Win32, KNC (`OFFLOAD=1 DBG=1 MNK=23 PEDANTIC=2 STATIC=0`)
+* Environments: Cray (CCE/Cray, CCE/Intel, CCE/GNU), MinGW 64-bit, Cygwin
+* Deep static analysis (Coverity)
+* ARM cross-compilation
 
 **Debugging CI Failures**
 * Rely on a virtualized environment (Vagrant) similar to the Travis-CI environment, and attempt to build, debug, reproduce the failure.
