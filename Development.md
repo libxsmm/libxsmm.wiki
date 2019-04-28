@@ -12,7 +12,7 @@
 * The release information is drafted and ready.
 
 **Pedantic Tests**: this is an incomplete list only given by keywords as a reminder
-* Exotic configurations list: `ILP64=1` with Win32, KNC (`OFFLOAD=1 DBG=1 MNK=23 PEDANTIC=2 STATIC=0`)
+* Exotic: `ILP64=1` with Win32, KNC (`OFFLOAD=1 DBG=1 MNK=23 PEDANTIC=2 STATIC=0` w/ Intel Compiler 2017)
 * Environments: Cray (CCE/Cray, CCE/Intel, CCE/GNU), MinGW 64-bit, Cygwin
 * Deep static analysis (Coverity)
 * ARM cross-compilation
