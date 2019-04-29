@@ -28,6 +28,8 @@ Cygwin (non-MinGW) is fully supported. Please note, that all limitations of Micr
 make
 ```
 
+LIBXSMM can be built as a static library as well as a dynamic link library (STATIC=0).
+
 #### MinGW/Cygwin
 
 This is about the Cygwin-hosted bits of MinGW. The `-fno-asynchronous-unwind-tables` compiler flag is automatically applied. Please note, that all limitations of Microsoft Windows apply.
