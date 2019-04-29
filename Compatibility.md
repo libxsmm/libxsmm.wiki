@@ -21,7 +21,7 @@ The compatibility settings imply minor issues when using the CRAY compiler: full
 
 #### Microsoft Windows
 
-Microsoft Windows is [supported](https://github.com/hfp/libxsmm/wiki/Q&A#what-operating-systems-are-covered-by-libxsmm-and-what-about-microsoft-windows) using the Microsoft Visual Studio environment (no `make`). It is advised to review the build settings. However, the following configurations are available: `debug`, `release`, and release mode with `symbols`. JIT-code generation is enabled but limited to the MM domain (GEMM kernels and matcopy kernels; no transpose kernels). GEMM kernels with prefetch signature remain as non-prefetch kernels i.e., prefetch locations are ignored due to the effort of fully supporting the Windows calling convention. The SpMM is enabled for JIT-code generation but it has not been tested.
+Microsoft Windows is [supported](https://github.com/hfp/libxsmm/wiki/Q&A#what-operating-systems-are-covered-by-libxsmm-and-what-about-microsoft-windows) using the Microsoft Visual Studio environment (no `make`). It is advised to review the build settings. However, the following configurations are available: `debug`, `release`, and release mode with `symbols`. JIT-code generation is enabled but limited to the MM domain (GEMM kernels and matcopy kernels; no transpose kernels). GEMM kernels with prefetch signature remain as non-prefetch kernels i.e., prefetch locations are ignored due to the effort of fully supporting the Windows calling convention. Due to the latter, kernel calls may be wrapped into an own function since LIBXSMM is not fully caller-safe.
 
 #### Cygwin
 
@@ -60,6 +60,8 @@ Similar to Cygwin/MinGW, the `-fno-asynchronous-unwind-tables` flag is automatic
 make
 ```
 
+LIBXSMM can be built as a static library as well as a dynamic link library (`STATIC=0`).
+
 ### OSX
 
 LIBXSMM for OSX is fully supported (i.e., it qualifies a release). The default is to rely on Apple's Clang based (platform-)compiler ("gcc"). However, the actual GCC as well as the Intel Compiler for OSX can be used.
@@ -76,7 +78,7 @@ An attempt to run the [tests](https://github.com/hfp/libxsmm/wiki/Validation) ma
 
 ### PGI
 
-The PGI compiler suite is occasionally tested. The PGI-supplied intrinsics header does not compile as C++ code, hence using LIBXSMM in header-only form (with a C++ application) takes a performance hit.
+The PGI compiler suite is occasionally tested. The PGI-supplied intrinsics header does not compile as C++ code, hence using LIBXSMM in header-only form (with a C++ application) takes a performance hit. For PGI compiler, intrinsics are automatically disabled because of compilation or linker errors (`INTRINSIC=0`).
 
 ```bash
 make \
