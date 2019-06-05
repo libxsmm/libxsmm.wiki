@@ -2,6 +2,9 @@ Dear Contributor,
 
 this is an agile project, and you are welcome to make suggestions, to improve our implementation, or to evolve (and perhaps refine) the interface of LIBXSMM! There are a few rules and coding standards to follow, and we are asking you to review (and perhaps discuss and refine these rules), but to also adhere with your best effort. Right now, rules are not "enforced" by scripts or such. If this would be helpful - please let us know.
 
+**Collaboration**
+* List of forks ordered by date: [https://api.github.com/repos/hfp/libxsmm/forks?sort=newest](https://api.github.com/repos/hfp/libxsmm/forks?sort=newest)
+
 **Coding Standard**
 * The library is implemented in C, and more specifically adheres **pedantically** to the C89 standard. One may check compilation of any contribution using **`make PEDANTIC=2`**.
 * Since the library also supports a [header-only](https://github.com/hfp/libxsmm/#header-only) use case (mainly aiming for C++ libraries using LIBXSMM), the C code must be also accepted as C++ code. This is currently only weakly exercised (`make test-cpp`).
