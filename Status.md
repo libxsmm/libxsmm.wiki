@@ -15,8 +15,6 @@ Travis CI | [![Build status](https://travis-ci.org/hfp/libxsmm.svg?branch=master
 Name | Status | Release | Master
 -----|--------|---------|-------
 CNN-0 | [![Build status](https://badge.buildkite.com/a0152fef01d7e96ed81498b99c9ea89c547d0bfe3571bee8eb.svg)](https://buildkite.com/intel/cnn-0) | &#10004; | &#10004;
-CNN-1 | [![Build status](https://badge.buildkite.com/97f0c5c9fd79325bd303771da3f42adc4dadf227e44928947f.svg)](https://buildkite.com/intel/cnn-1) | &#10004; | &#10004;
-CNN-2 | [![Build status](https://badge.buildkite.com/df3e511c9ef0271f73d887da79126e48de0d9c121eaee64955.svg)](https://buildkite.com/intel/cnn-2) | &#10004; | &#10004;
 CNN-3 | [![Build status](https://badge.buildkite.com/fbddd79db33e5689d61934e32563cf43fbc8cb6a2b8300f20a.svg)](https://buildkite.com/intel/cnn-3) | &#10004; | &#10004;
 CNN-4 | [![Build status](https://badge.buildkite.com/3cd19f744b0e8a9ef3d4c53e0b2cfeecb14efa924e03f54089.svg)](https://buildkite.com/intel/cnn-4) | &#10004; | &#10004;
 DNN | [![Build status](https://badge.buildkite.com/0cffdb31ced5ab25ab3973c65d8f9130772d35d5813afb11ac.svg)](https://buildkite.com/intel/dnn) | &#10004; | &#10004;
