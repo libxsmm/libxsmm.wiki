@@ -12,11 +12,4 @@ GCC older | [![Build status](https://badge.buildkite.com/5c3fd242c27b364186eef13
 GCC current | [![Build status](https://badge.buildkite.com/2e962d4cfc7ddb10a6cd6c27b0d8033edf179a799e156cb363.svg)](https://buildkite.com/intel/gcc-current) | &#10004; | &#10004;
 Travis CI | [![Build status](https://travis-ci.org/hfp/libxsmm.svg?branch=master)](https://travis-ci.org/hfp/libxsmm) | &#10004; | &#10004;
 
-Name | Status | Release | Master
------|--------|---------|-------
-CNN-0 | [![Build status](https://badge.buildkite.com/a0152fef01d7e96ed81498b99c9ea89c547d0bfe3571bee8eb.svg)](https://buildkite.com/intel/cnn-0) | &#10004; | &#10004;
-CNN-3 | [![Build status](https://badge.buildkite.com/fbddd79db33e5689d61934e32563cf43fbc8cb6a2b8300f20a.svg)](https://buildkite.com/intel/cnn-3) | &#10004; | &#10004;
-CNN-4 | [![Build status](https://badge.buildkite.com/3cd19f744b0e8a9ef3d4c53e0b2cfeecb14efa924e03f54089.svg)](https://buildkite.com/intel/cnn-4) | &#10004; | &#10004;
-DNN | [![Build status](https://badge.buildkite.com/0cffdb31ced5ab25ab3973c65d8f9130772d35d5813afb11ac.svg)](https://buildkite.com/intel/dnn) | &#10004; | &#10004;
-
 [![coverage](https://codecov.io/github/hfp/libxsmm/coverage.svg?branch=master)](https://codecov.io/github/hfp/libxsmm?branch=master)
