@@ -80,8 +80,5 @@ An attempt to run the [tests](https://github.com/hfp/libxsmm/wiki/Validation) ma
 The PGI Compiler&#160;2019 (and later) is supported. Earlier versions were only occasionally tested and automatically enabled the `COMPATIBLE=1` and `INTRINSIC=0` settings.
 
 ```bash
-make \
-  CXX=/opt/pgi/linux86-64/2018/bin/pgc++ \
-  CC=/opt/pgi/linux86-64/2018/bin/pgcc \
-  FC=/opt/pgi/linux86-64/2018/bin/pgf95
+make CXX=pgc++ CC=pgcc FC=pgfortran
 ```
