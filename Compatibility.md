@@ -77,7 +77,7 @@ An attempt to run the [tests](https://github.com/hfp/libxsmm/wiki/Validation) ma
 
 ### PGI
 
-The PGI compiler suite is occasionally tested. The PGI-supplied intrinsics header does not compile as C++ code, hence using LIBXSMM in header-only form (with a C++ application) takes a performance hit. For PGI compiler, intrinsics are automatically disabled because of compilation or linker errors (`INTRINSIC=0`).
+The PGI Compiler&#160;2019 (and later) is supported. Earlier versions were only occasionally tested and automatically enabled the `COMPATIBLE=1` and `INTRINSIC=0` settings.
 
 ```bash
 make \
