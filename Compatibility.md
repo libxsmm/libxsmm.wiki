@@ -88,5 +88,5 @@ make CXX=pgc++ CC=pgcc FC=pgfortran
 The Tiny C Compiler (TinyCC) is not exactly a supported target but rather a test of portability of LIBXSMM's code base. In particular, LIBXSMM is not thread-safe when TinyCC is used due to lack of support for thread-local storage (TLS).
 
 ```bash
-make CC=tcc ECFLAGS=-I/path/to/tinycc/include THREADS=0 INTRINSICS=0 VLA=0
+make CC=tcc THREADS=0 INTRINSICS=0 VLA=0 ASNEEDED=0 BLAS=0 FORCE_CXX=0
 ```
