@@ -59,9 +59,11 @@ scripts/tool_test.sh 1 .fullci
 
 In the above example, a file named `.fullci` may contain path/file patterns (wildcard format) triggering a full test if the files changed by the commit match any of the patterns.
 
-### Non-Intel Architecture
+### Portability
 
-It is desirable to exercise portability and reliability of LIBXSMM's source code even without supporting such an architecture by the means of successful compilation, linkage, and exercising generic tests. This section is not about Intel Architecture (or compatible). Make sure to rely on `PLATFORM=1`, otherwise a compilation error should occur: Intel Architecture or compatible CPU required! The compilation error avoids (automated) attempts to upstream LIBXSMM to an unsupported platform. LIBXSMM is upstreamed for Intel Architecture on all major Linux distributions, FreeBSD, and others.
+It is desirable to exercise portability and reliability of LIBXSMM's source code even on Non-Intel Architecture by the means of compilation, linkage, and generic tests. This section is *not* about Intel Architecture (or compatible). Successful compilation (or even running some of the tests successfully) does not mean LIBXSMM is valuable on that platform.
+
+Make sure to rely on `PLATFORM=1`, otherwise a compilation error should occur _Intel Architecture or compatible CPU required!_ This error avoids (automated) attempts to upstream LIBXSMM to an unsupported platform. LIBXSMM is upstreamed for Intel Architecture on all major Linux distributions, FreeBSD, and others. If compilation fails with _LIBXSMM is only supported on a 64-bit platform!_, `make PLATFORM=1 DBG=1` may be used to exercise compilation.
 
 #### IBM XL Compiler for Linux (POWER)
 
