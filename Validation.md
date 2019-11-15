@@ -61,10 +61,19 @@ In the above example, a file named `.fullci` may contain path/file patterns (wil
 
 ### Non-Intel Architecture
 
-It is desirable to exercise portability and reliability of LIBXSMM's source code even without supporting such an architecture by the means of successful compilation, linkage, and exercising generic tests. This section is not about Intel Architecture (or compatible).
+It is desirable to exercise portability and reliability of LIBXSMM's source code even without supporting such an architecture by the means of successful compilation, linkage, and exercising generic tests. This section is not about Intel Architecture (or compatible). Make sure to rely on `PLATFORM=1`, otherwise a compilation error should occur: Intel Architecture or compatible CPU required! The compilation error avoids (automated) attempts to upstream LIBXSMM to an unsupported platform. LIBXSMM is upstreamed for Intel Architecture on all major Linux distributions, FreeBSD, and others.
 
-#### IBM XL Compiler for Linux
+#### IBM XL Compiler for Linux (POWER)
 
 ```bash
-make CC=xlc CXX=xlc++ FC=xlf PLATFORM=1
+make PLATFORM=1 CC=xlc CXX=xlc++ FC=xlf
+```
+
+#### Cross-compilation for ARM
+
+```bash
+make PLATFORM=1 AR=arm-linux-gnueabi-ar \
+  FC=arm-linux-gnueabi-gfortran \
+  CXX=arm-linux-gnueabi-g++ \
+  CC=arm-linux-gnueabi-gcc
 ```
