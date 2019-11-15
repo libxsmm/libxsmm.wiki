@@ -58,3 +58,13 @@ scripts/tool_test.sh 1 .fullci
 ```
 
 In the above example, a file named `.fullci` may contain path/file patterns (wildcard format) triggering a full test if the files changed by the commit match any of the patterns.
+
+### Non-Intel Architecture
+
+It is desirable to exercise portability and reliability of LIBXSMM's source code even without supporting such an architecture by the means of successful compilation, linkage, and exercising generic tests. This section is not about Intel Architecture (or compatible).
+
+#### IBM XL Compiler for Linux
+
+```bash
+make CC=xlc CXX=xlc++ FC=xlf PLATFORM=1
+```
