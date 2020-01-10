@@ -2,9 +2,10 @@ The status (as shown below) is auto-updated for every commit of LIBXSMM. The Tra
 
 Name | Status
 -----|-------
+Deep Learning | [![Build status](https://badge.buildkite.com/0cffdb31ced5ab25ab3973c65d8f9130772d35d5813afb11ac.svg)](https://buildkite.com/intel/deep-learning)
 Intel legacy | [![Build status](https://badge.buildkite.com/50789cf8d9579541e5ab5882a99a765ee3590dc966ecf3eccc.svg)](https://buildkite.com/intel/intel-legacy)
-Intel older | [![Build status](https://badge.buildkite.com/92cef709f74713e293f30cc9fc16eb31ac6e51a96dd7cd0afe.svg)](https://buildkite.com/intel/intel-older)
 Intel current | [![Build status](https://badge.buildkite.com/63b5dc4095f460f1c011ae782f8e67ec0b8a6a9732d8abe3c7.svg)](https://buildkite.com/intel/intel-current)
+Intel older | [![Build status](https://badge.buildkite.com/b5c452523ea223bb6e1693e8ee8f334b6dcae9b3104124f4ab.svg)](https://buildkite.com/intel/intel-new)
 Clang older | [![Build status](https://badge.buildkite.com/9049e809bc25ec244525a66daf085492dc9b13bdd457e1f727.svg)](https://buildkite.com/intel/clang-older)
 Clang current | [![Build status](https://badge.buildkite.com/dafe7b363a2e66f7d5c9087f074f3eceb69b9aae4278202fd7.svg)](https://buildkite.com/intel/clang-current)
 GCC legacy | [![Build status](https://badge.buildkite.com/416f6c1e57c061a355dcbadb7553dc1ead225c22ce4081231f.svg)](https://buildkite.com/intel/gcc-legacy)
