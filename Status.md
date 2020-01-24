@@ -1,4 +1,4 @@
-The status (as shown below) is auto-updated for every commit of LIBXSMM. The Travis CI test set covers a broad range and most facilities of LIBXSMM, and it runs on the Travis cloud infrastructure (typically on hardware with fairly older capabilities) as well as on dedicated hardware (up to AVX-512 capable systems). The DNN-tests are using the [DNN code samples](https://github.com/hfp/libxsmm/tree/master/samples/deeplearning/cnnlayer) and the tests are covering the full range of supported hardware (including the fallback code-paths).
+The status (as shown below) is auto-updated for every commit of LIBXSMM. The Travis CI test set covers a broad range and most facilities of LIBXSMM (Travis cloud infrastructure is typically hardware with fairly older capabilities). The Buildkite based tests including Deep Learning tests run on dedicated hardware. The DNN-tests mostly rely on [DNN code samples](https://github.com/hfp/libxsmm/tree/master/samples/deeplearning/cnnlayer). Buildkite tests are covering the full range of supported hardware from latest capabilities down to baseline and fallback code-paths.
 
 Name | Status
 -----|-------
