@@ -79,11 +79,15 @@ make CC=tcc THREADS=0 INTRINSICS=0 VLA=0 ASNEEDED=0 BLAS=0 FORCE_CXX=0
 
 #### IBM XL Compiler for Linux (POWER)
 
+The POWER platform requires aforementioned `PLATFORM=1` to unlock compilation.
+
 ```bash
 make PLATFORM=1 CC=xlc CXX=xlc++ FC=xlf
 ```
 
 #### Cross-compilation for ARM
+
+The ARM platform requires aforementioned `PLATFORM=1` to unlock compilation. Please note, `PLATFORM=1` also unlocks compilation for 32-bit targets.
 
 ```bash
 make PLATFORM=1 AR=arm-linux-gnueabi-ar \
