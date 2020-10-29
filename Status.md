@@ -6,6 +6,6 @@ Intel | [![Build status](https://badge.buildkite.com/63b5dc4095f460f1c011ae782f8
 Clang | [![Build status](https://badge.buildkite.com/dafe7b363a2e66f7d5c9087f074f3eceb69b9aae4278202fd7.svg)](https://buildkite.com/intel/clang)
 GCC | [![Build status](https://badge.buildkite.com/2e962d4cfc7ddb10a6cd6c27b0d8033edf179a799e156cb363.svg)](https://buildkite.com/intel/gcc)
 Deep Learning | [![Build status](https://badge.buildkite.com/0cffdb31ced5ab25ab3973c65d8f9130772d35d5813afb11ac.svg)](https://buildkite.com/intel/deep-learning)
-Travis CI | [![Build status](https://travis-ci.org/hfp/libxsmm.svg?branch=master)](https://travis-ci.org/hfp/libxsmm)
+Travis CI | [![Build status](https://travis-ci.com/hfp/libxsmm.svg?branch=master)](https://travis-ci.com/hfp/libxsmm)
 
 [![coverage](https://codecov.io/github/hfp/libxsmm/coverage.svg?branch=master)](https://codecov.io/github/hfp/libxsmm?branch=master)
