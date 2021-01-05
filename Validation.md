@@ -1,4 +1,4 @@
-### Basic Tests
+## Basic Tests
 
 To run basic [tests](http://libxsmm.readthedocs.io/#classic-library-abi):
 
@@ -14,7 +14,7 @@ make STATIC=0 tests
 
 There is a whole collection of test targets available (`test-cp2k`, `test-cpp`, `test-nek`). However, it is then better to rely on test-suites.
 
-### Test Suites
+## Test Suites
 
 It is possible to run tests like LIBXSMM's continuous integration ([https://travis-ci.org/hfp/libxsmm](https://travis-ci.org/hfp/libxsmm)):
 
@@ -42,7 +42,7 @@ AVX=3 MIC=0 TESTSET=test-dnn scripts/tool_test.sh
 
 Please note, the suite/test itself may be comprised of key-value pairs that take precedence.
 
-### CI Tests
+## CI Tests
 
 The `tool_test.sh` script is included in repository archives and releases i.e., it works for non-repository folders. In contrast, the Continuous Integration (CI) use case relies on the Git command being present and the folder being a Git-clone.
 
@@ -59,7 +59,7 @@ scripts/tool_test.sh 1 .fullci
 
 In the above example, a file named `.fullci` may contain path/file patterns (wildcard format) triggering a full test if the files changed by the commit match any of the patterns.
 
-### Portability
+## Portability
 
 It is desirable to exercise portability and reliability of LIBXSMM's source code even on Non-Intel Architecture by the means of compilation, linkage, and generic tests. This section is *not* about Intel Architecture (or compatible). Successful compilation (or even running some of the tests successfully) does not mean LIBXSMM is valuable on that platform.
 
@@ -69,7 +69,7 @@ If platform support is forced (`PLATFORM=1`), runtime code generation is disable
 
 **Note**: JIT-support normally guarantees a non-NULL code pointer ("kernel") if the request is according to the [limitations](https://github.com/hfp/libxsmm/wiki/Q&A#what-is-a-small-matrix-multiplication) (user-code is not asked to check for a NULL-kernel), which does not hold true if JIT is enabled on a platform that does not implement it.
 
-#### TinyCC
+### TinyCC
 
 The Tiny C Compiler (TinyCC) supports Intel Architecture, but lacks at least support for thread-local storage (TLS).
 
@@ -77,7 +77,7 @@ The Tiny C Compiler (TinyCC) supports Intel Architecture, but lacks at least sup
 make CC=tcc THREADS=0 INTRINSICS=0 VLA=0 ASNEEDED=0 BLAS=0 FORCE_CXX=0
 ```
 
-#### IBM XL Compiler for Linux (POWER)
+### IBM XL Compiler for Linux (POWER)
 
 The POWER platform requires aforementioned `PLATFORM=1` to unlock compilation.
 
@@ -85,7 +85,7 @@ The POWER platform requires aforementioned `PLATFORM=1` to unlock compilation.
 make PLATFORM=1 CC=xlc CXX=xlc++ FC=xlf
 ```
 
-#### Cross-compilation for ARM
+### Cross-compilation for ARM
 
 The ARM platform requires aforementioned `PLATFORM=1` to unlock compilation. Please note, `PLATFORM=1` also unlocks compilation for 32-bit targets.
 
