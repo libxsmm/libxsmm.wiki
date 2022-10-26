@@ -17,10 +17,6 @@
 * Deep static analysis (Coverity)
 * ARM cross-compilation
 
-**Debugging CI Failures**
-* Rely on a virtualized environment (Vagrant) similar to the Travis-CI environment, and attempt to build, debug, reproduce the failure.
-* Download [artifacts](https://www.strongspace.com/shared/k3pfkushey) as built by [Travis-CI](https://travis-ci.org/libxsmm/libxsmm) environment and attempt to debug locally (likely different environment).
-
 ### Longer-term Issues
 
 * [Issue #13](https://github.com/libxsmm/libxsmm/issues/13): Remove exit calls and instead propagate errors to the call side
