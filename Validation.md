@@ -26,17 +26,22 @@ The above command runs the entire collection ("scripts/tool_test.sh 0"). However
 scripts/tool_test.sh 1
 ```
 
-In general, all key-value pairs that are valid for LIBXSMM's `make` can be specified:
+In general, key-value pairs that are valid for LIBXSMM's `make` can be specified:
 
 ```bash
 AVX=3 DBG=1 scripts/tool_test.sh
 ```
 
-Please note, the suite/test itself may be comprised of key-value pairs that take precedence.
+There are several collections of specific domains:
+
+* `samples/utilities/wrap/wrap-test.sh`: test substituting standard symbols at link/run-time (gemm, gemv, etc).
+* `samples/xgemm/kernel_test.sh`: test SMM kernels in an almost exhaustive fashion (brute-force).
+* `samples/eltwise/run_test.sh`: test all kinds of element-wise kernels and variants.
+* `samples/pyfr/test.sh`: test Sparse Matrix times Dense Matrix (FsSpMDM).
 
 ## CI Tests
 
-The `tool_test.sh` script is included in repository archives and releases, i.e., it works for non-repository folders. In contrast, the Continuous Integration (CI) relies on the Git command being present and the folder being a cloned repository.
+The `tool_test.sh` script is included in repository archives and releases, i.e., it works for non-repository folders. In contrast, the Continuous Integration (CI) relies on the Git command being present and the main folder being a cloned repository.
 
 ## Portability
 
