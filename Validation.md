@@ -39,6 +39,20 @@ There are several collections of tests covering specific domains:
 * `samples/eltwise/run_test.sh`: test all kinds of element-wise kernels and variants.
 * `samples/pyfr/test.sh`: test Sparse Matrix times Dense Matrix (FsSpMDM).
 
+## Reproduce Failures
+
+LIBXSMM's [verbose mode](https://libxsmm.readthedocs.io/#verbose-mode) can print the invocation arguments when launching a test driver (`LIBXSMM_VERBOSE=4` and beyond). For example (`LIBXSMM_VERBOSE=4 ./run_test_avx2.sh`), the termination message of a failing test may look like:
+
+```text
+[...]
+LIBXSMM_TARGET: hsw
+Registry and code: 13 MB + 8 KB (meltw=1)
+Command: ./eltwise_binary_simple 1 0 F32 F32 F32 F32 10 10 10 10 
+[...]
+```
+
+**Note**: scripts such `scripts/tool_pexec.sh` suppress error output (console) by default and capture error output in individual files, i.e., verbose output may not be immediately visible.
+
 ## Portability
 
 It is desirable to exercise portability and reliability of LIBXSMM's source code even on Non-Intel Architecture by the means of compilation, linkage, and generic tests. This section is *not* about Intel Architecture (or compatible). Successful compilation (or even running some of the tests successfully) does not mean LIBXSMM is valuable on that platform.
