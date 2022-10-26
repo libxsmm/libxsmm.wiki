@@ -1,6 +1,6 @@
 ## Basic Tests
 
-To run basic [tests](http://libxsmm.readthedocs.io/#classic-library-abi):
+To run basic tests:
 
 ```bash
 make tests
