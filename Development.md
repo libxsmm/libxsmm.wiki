@@ -30,3 +30,4 @@
 * [Issue #85](https://github.com/libxsmm/libxsmm/issues/85): Support the CBLAS interface
 * [Issue #92](https://github.com/libxsmm/libxsmm/issues/92): Deprecating libxsmm_prefetch_type
 * [Issue #153](https://github.com/libxsmm/libxsmm/issues/153): libxsmm_gemm with trans arguments "T", "T"
+* [Issue #227](https://github.com/libxsmm/libxsmm/issues/227): Complex number support (complex GEMM).
