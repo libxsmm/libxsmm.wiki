@@ -39,8 +39,6 @@ LIBXSMM_TARGET: clx
 ## I am relying on a prebuilt version of an application, and I am concerned about optimal compiler flags.
 LIBXSMM uses JIT-generated code according to the CPUID of the system. This is independent of the compiler flags used to build the library. If LIBXSMM was incorporated per [classic ABI](https://libxsmm.readthedocs.io/#classic-library-abi), `LIBXSMM_DUMP_BUILD=1` environment variable allows to print build flags at termination of the application. The output of `LIBXSMM_DUMP_BUILD=1` can yield hints about the flags used to build the application (if similar to the flags used for LIBXSMM).
 
-For concerns regarding the code of an application that cannot benefit from LIBXSMM, one may have a look at the build recipes of the [XCONFIGURE](http://xconfigure.readthedocs.io/) project.
-
 ## What Operating Systems are covered by LIBXSMM, and what about Microsoft Windows?
 The answer here focuses on the actual runtime support rather than the supported compiler tool chains used to build the library. All flavors of Linux are supported (if the library was successfully built), which includes installations running a security-hardened Linux kernel (SELinux). The Apple OS (OSX) is supported, which also includes more recent SIP-enabled versions (System Integrity Protection). The BSD OS is likely supported, but building the library is only occasionally validated. Microsoft Windows is supported for non-JIT operation, and for most (e.g., GEMM and MATCOPY) of the JIT-kernels (prefetch signature is not supported). There is currently no support for JIT in the DNN domain (no further check is performed, i.e., crash at runtime). See also [issue #71](https://github.com/libxsmm/libxsmm/issues/71).
 
